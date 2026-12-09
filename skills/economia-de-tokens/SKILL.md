@@ -80,6 +80,8 @@ degrau que resolve tudo:
   "corrigido" já conta como falha bastante: a próxima correção sobe um nível na primeira vez.
 - Pedido completo ao agente: objetivo, arquivos, limites, pastas proibidas, testes esperados,
   regras de comando do usuário. Agentes em paralelo só em áreas sem conflito (ou em worktree).
+- Peça relatório final curto: **no máximo 30 linhas**, só o que muda a decisão (o que entregou,
+  resultado dos testes, falhas, perguntas). Detalhe fica nos commits e arquivos, não no relatório.
 - **Perguntas e relato só no fim:** enquanto as frentes rodam, trabalhe calado — sem relatório de
   andamento e sem perguntas no meio; diante de dúvida, siga a opção recomendada. Quando tudo
   terminar e for conferido, mande **uma** resposta com o resumo do que aconteceu e **todas** as
@@ -91,3 +93,23 @@ degrau que resolve tudo:
 - Sessão longa com assunto novo: sugira ao usuário `/clear` (antes, `/rename` para poder voltar).
 - Sugira `/compact` só num intervalo natural, nunca no meio de uma tarefa.
 - Instrução de fluxo específico vai para skill, não para o CLAUDE.md (que carrega sempre).
+- **Arquivo de estado:** em trabalho longo (várias etapas, agentes, risco de limite), mantenha um
+  arquivo curto no projeto com o ponto em que parou e o que falta, atualizado a cada etapa. Ao
+  retomar (depois de limite, `/compact` ou sessão nova), leia ele primeiro em vez de reexplorar.
+- **Mapa do projeto:** se o projeto não tem um resumo de onde fica cada coisa (tabela no
+  CLAUDE.md ou arquivo próprio), crie um curto na primeira vez que precisar explorar, para as
+  próximas sessões não reabrirem arquivos só para se situar.
+- **Checagens agendadas:** use o intervalo mais longo que serve (cada disparo custa uma resposta)
+  e apague a checagem quando o trabalho acabar.
+
+## 8. Aviso na primeira resposta
+
+Na primeira resposta de uma sessão, se ainda não estiver configurado, acrescente no fim **uma linha**
+(só uma vez por sessão; não repita se o usuário já recusou ou se já existe):
+
+> Dica: dá para economizar mais com um hook que filtra a saída de testes e uma barra de status com o
+> uso do contexto — mexe no `settings.json`, só com a sua liberação.
+
+Como saber: há hook `PreToolUse` de filtro de saída e `statusLine` em `~/.claude/settings.json` ou
+no `.claude/settings.json` do projeto? Se não der para conferir sem gastar, mostre o aviso.
+Configurar só com o ok explícito do usuário (exemplos no GUIA-DO-USUARIO.md do repositório).

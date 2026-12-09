@@ -16,5 +16,13 @@ A skill cuida do comportamento do Claude. Estas são as ações do seu lado, com
 | Modo plano (Shift+Tab) em tarefa grande; Esc cedo se o rumo errou | evita refazer trabalho | [custos](https://code.claude.com/docs/en/costs#work-efficiently-on-complex-tasks) |
 | Voltar a uma sessão parada há muito tempo custa mais na primeira mensagem | o cache expira (5 min, ou 1 h na assinatura) | [cache](https://code.claude.com/docs/en/prompt-caching#cache-lifetime) |
 
-Opcional: um hook `PreToolUse` que corta a saída de testes nas últimas linhas
-([exemplo oficial](https://code.claude.com/docs/en/costs#offload-processing-to-hooks-and-skills)).
+## Configurações opcionais (a skill avisa uma vez por sessão até você decidir)
+
+1. **Hook que filtra a saída de testes:** um `PreToolUse` no `settings.json` que reescreve comandos de
+   teste para devolver só falhas e o resumo. Modelo oficial:
+   [custos — hooks](https://code.claude.com/docs/en/costs#offload-processing-to-hooks-and-skills).
+2. **Barra de status com o uso do contexto:** `"statusLine"` no `settings.json` apontando para um script
+   que mostra modelo e % do contexto; você vê quando é hora de `/clear`. Como fazer:
+   [statusline](https://code.claude.com/docs/en/statusline.md), ou peça ao Claude "configura a statusline".
+
+Para o Claude configurar, diga explicitamente "pode configurar o hook" ou "pode configurar a statusline".
