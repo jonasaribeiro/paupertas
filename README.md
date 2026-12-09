@@ -1,5 +1,7 @@
 # Paupertas
 
+🇬🇧 [English version](README.en.md)
+
 *Paupertas* é "pobreza" em latim: o voto franciscano de viver com pouco, sem desperdício.
 
 Skill para o [Claude Code](https://code.claude.com) que deixa toda sessão mais econômica em tokens sem
@@ -25,6 +27,10 @@ recomendações oficiais de [custos](https://code.claude.com/docs/en/costs) e
    ```
 
 Sessões já abertas passam a usar quando forem reabertas.
+
+**Ou como plugin** (Claude Code): `/plugin marketplace add jonasaribeiro/paupertas` e depois
+`/plugin install paupertas@jonasaribeiro` (traz as duas línguas; o passo 2 acima continua valendo,
+apontando para `paupertas:paupertas`).
 
 ## O que fica com você
 

@@ -1,5 +1,7 @@
 # O que você faz para gastar menos (fora da skill)
 
+🇬🇧 [English version](USER-GUIDE.md)
+
 A skill cuida do comportamento do Claude. Estas são as ações do seu lado, com a fonte oficial.
 
 | Ação | Por quê | Fonte |

@@ -1,0 +1,12 @@
+{
+  "name": "jonasaribeiro",
+  "description": "Skills do jonasaribeiro para o Claude Code / jonasaribeiro's Claude Code skills",
+  "owner": { "name": "jonasaribeiro" },
+  "plugins": [
+    {
+      "name": "paupertas",
+      "source": "./",
+      "description": "Economia de tokens sem perder qualidade / Token savings without losing quality (PT-BR + EN)"
+    }
+  ]
+}
