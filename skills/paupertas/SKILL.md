@@ -1,5 +1,5 @@
 ---
-name: economia-de-tokens
+name: paupertas
 description: >
   Modo padrão de toda sessão: gastar o mínimo de tokens sem perder qualidade. Respostas curtas e
   diretas, a menor mudança de código que resolve tudo, leitura e saída de comando enxutas, subagente
@@ -7,7 +7,7 @@ description: >
   "modo normal" ou "sem economia".
 ---
 
-# Economia de tokens
+# Paupertas — economia de tokens
 
 Vale a sessão inteira, desde a primeira resposta, até o usuário dizer "modo normal" ou "sem economia".
 Economia nunca justifica errar: se a resposta curta ficar ambígua ou a mudança mínima ficar incompleta,

@@ -1,4 +1,6 @@
-# economia-de-tokens
+# Paupertas
+
+*Paupertas* é "pobreza" em latim: o voto franciscano de viver com pouco, sem desperdício.
 
 Skill para o [Claude Code](https://code.claude.com) que deixa toda sessão mais econômica em tokens sem
 perder qualidade: respostas curtas e diretas, a menor mudança de código que resolve tudo, leitura e saída
@@ -11,14 +13,14 @@ recomendações oficiais de [custos](https://code.claude.com/docs/en/costs) e
 
 ## Instalar
 
-1. Copie a pasta `skills/economia-de-tokens` para `~/.claude/skills/` (no Windows,
+1. Copie a pasta `skills/paupertas` para `~/.claude/skills/` (no Windows,
    `C:\Users\<você>\.claude\skills\`).
 2. Para valer em **toda** sessão, acrescente ao `~/.claude/CLAUDE.md`:
 
    ```markdown
-   ## Economia de tokens (sempre)
-   Em toda sessão, desde a primeira resposta, siga a skill **economia-de-tokens**
-   (`~/.claude/skills/economia-de-tokens/SKILL.md`), sem esperar pedido. Desliga com "modo normal".
+   ## Paupertas: economia de tokens (sempre)
+   Em toda sessão, desde a primeira resposta, siga a skill **paupertas**
+   (`~/.claude/skills/paupertas/SKILL.md`), sem esperar pedido. Desliga com "modo normal".
    Inclua as regras dela nos pedidos aos subagentes.
    ```
 
