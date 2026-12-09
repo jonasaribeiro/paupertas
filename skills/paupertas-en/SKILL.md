@@ -39,6 +39,14 @@ first step that solves everything:
 - Never cut validation, error handling, security, accessibility, or the test of logic with branches,
   money or security.
 - Comment only to explain the why that the code does not show, in one line.
+- **No duplicated code:** before writing a function, search (Grep) for something similar and reuse it.
+  On the third repetition of the same snippet, extract it to one place; with two, only if it is rule
+  logic (calculation, validation), never just to "make it generic".
+- **No giant files:** a file over ~400 lines or mixing subjects is split by subject when you are
+  changing it (a large file is expensive on every read). Do not reorganize what you are not touching.
+- **Documentation for Claude to navigate:** the project's CLAUDE.md has a short "where things are" map
+  (folder → what) and the test commands; a folder with its own rules gets a README of a few lines.
+  Update the map when you create a new folder or module. No long documentation that repeats the code.
 - Close with one line: what was left out or not verified.
 
 ## 3. Reading and tools

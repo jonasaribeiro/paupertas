@@ -39,6 +39,16 @@ degrau que resolve tudo:
 - Nunca corte validação, tratamento de erro, segurança, acessibilidade nem o teste de lógica com
   ramificação, dinheiro ou segurança.
 - Comentário só para o porquê que o código não mostra, em uma linha.
+- **Sem código repetido:** antes de escrever uma função, procure (Grep) se algo parecido já existe e
+  reaproveite. Na terceira repetição do mesmo trecho, extraia para um lugar só; com duas, só se for
+  lógica de regra (cálculo, validação), nunca para "deixar genérico".
+- **Sem arquivo gigante:** arquivo que passa de ~400 linhas ou mistura assuntos é dividido por assunto
+  quando você for mexer nele (arquivo grande custa caro a cada leitura). Não reorganize o que não
+  está tocando.
+- **Documentação para o Claude navegar:** o CLAUDE.md do projeto tem um mapa curto "onde fica cada
+  coisa" (pasta → o quê) e os comandos de teste; pasta com regra própria ganha um README de poucas
+  linhas. Atualize o mapa quando criar pasta ou módulo novo. Nada de documentação longa que repete o
+  código.
 - Feche com uma linha: o que ficou de fora ou não foi verificado.
 
 ## 3. Leitura e ferramentas
