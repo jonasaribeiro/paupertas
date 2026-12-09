@@ -47,6 +47,8 @@ degrau que resolve tudo:
   está tocando.
 - **Documentação para o Claude navegar:** fica em `paupertas/mapa.md` (seção 7). Pasta com regra
   própria pode ganhar um README de poucas linhas. Nada de documentação longa que repete o código.
+- **Teste de regressão:** todo defeito encontrado ganha um teste que falha antes da correção e passa
+  depois; o teste fica no projeto. O nome descreve o defeito. (Desliga com `testes_regressao: não`.)
 - Feche com uma linha: o que ficou de fora ou não foi verificado.
 
 ## 3. Leitura e ferramentas
@@ -90,7 +92,8 @@ degrau que resolve tudo:
   regras de comando do usuário. Agentes em paralelo só em áreas sem conflito (ou em worktree).
 - Peça relatório final curto: **no máximo 30 linhas**, só o que muda a decisão (o que entregou,
   resultado dos testes, falhas, perguntas). Detalhe fica nos commits e arquivos, não no relatório.
-- **Perguntas e relato só no fim:** enquanto as frentes rodam, trabalhe calado — sem relatório de
+- **Perguntas e relato só no fim** (padrão `perguntas: auto`: vale para trabalho longo, com várias
+  frentes ou agentes; tarefa curta pergunta na hora): enquanto as frentes rodam, trabalhe calado — sem relatório de
   andamento e sem perguntas no meio; diante de dúvida, siga a opção recomendada. Quando tudo
   terminar e for conferido, mande **uma** resposta com o resumo do que aconteceu e **todas** as
   perguntas, numeradas, cada uma com a sua recomendação. Exceção: algo que bloqueia, quebra ou
@@ -148,6 +151,10 @@ responda só 'ok'". Se Sim para o semanal, outro disparo único no reset semanal
 trabalho ainda for longo, agende o próximo para +5 horas. Ao terminar tudo, apague (CronDelete) todos
 os disparos e avise numa linha. Não pergunte de novo na mesma sessão se o usuário já respondeu.
 
+Com `retomada: sempre com agentes` no config, não pergunte: ao lançar agentes, agende direto com
+`reset_5h` (e o semanal, se `retomada_semanal: sim` com `reset_semanal`), e só avise numa linha que
+a retomada está ligada e que precisa da sessão aberta. Com `retomada: nunca`, não pergunte nem agende.
+
 ## 9. Aviso na primeira resposta
 
 Na primeira resposta de uma sessão, se ainda não estiver configurado, acrescente no fim **uma linha**
@@ -159,3 +166,19 @@ Na primeira resposta de uma sessão, se ainda não estiver configurado, acrescen
 Como saber: há hook `PreToolUse` de filtro de saída e `statusLine` em `~/.claude/settings.json` ou
 no `.claude/settings.json` do projeto? Se não der para conferir sem gastar, mostre o aviso.
 Configurar só com o ok explícito do usuário (exemplos no GUIA-DO-USUARIO.md do repositório).
+
+## 10. Configuração do usuário
+
+No começo da sessão (ou ao entrar num projeto), leia se existirem: `~/.claude/paupertas/config.md`
+(todos os projetos) e depois `paupertas/config.md` do projeto, que vence o global. O que não estiver
+lá segue o padrão desta skill. Modelo com todas as opções e os padrões: `modelos/config.md` do
+repositório da Paupertas. Não crie o config sozinho; se o usuário pedir, copie o modelo na língua dele (traduzindo os
+comentários, se preciso), mantendo a explicação de cada opção.
+
+Chaves (padrão entre parênteses): `retomada` (perguntar), `reset_5h` (daqui 5 horas),
+`retomada_semanal` (não), `reset_semanal`; `respostas` (curto), `idioma`, `perguntas` (auto);
+`codigo` (full), `arquivo_grande` (400), `testes_regressao` (sim), `teste_focado`, `teste_completo`;
+`agentes_ao_mesmo_tempo` (3), `modelo_minimo` (haiku), `modelo_maximo` (opus), `falhas_para_subir` (2),
+`relatorio_max_linhas` (30); `mapa_e_estado` (criar), `no_git` (sim), `aviso_inicial` (sim);
+`commits`, `commit_sozinho` (não), `nunca_mexer` (pastas que não se toca nem se lê à toa).
+Regra do usuário no CLAUDE.md vence o config quando os dois falam da mesma coisa.

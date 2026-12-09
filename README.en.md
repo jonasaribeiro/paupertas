@@ -32,6 +32,13 @@ Sessions that are already open start using it when they are reopened.
 `/plugin install paupertas@jonasaribeiro` (brings both languages; step 2 above still applies, pointing to
 `paupertas:paupertas-en`).
 
+## Configure (optional)
+
+Copy [templates/config.md](templates/config.md) to `paupertas/config.md` in the project (or to
+`~/.claude/paupertas/config.md`, for all projects) and change whatever you want: automatic resume after
+the limit (5 hours and weekly), questions right away or at the end, regression tests, agents and models,
+forbidden folders.
+
 ## What stays with you
 
 Commands such as `/clear`, `/compact`, `/usage` and model choice are described in

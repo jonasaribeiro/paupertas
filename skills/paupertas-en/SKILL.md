@@ -48,6 +48,8 @@ first step that solves everything:
   changing it (a large file is expensive on every read). Do not reorganize what you are not touching.
 - **Documentation for Claude to navigate:** lives in `paupertas/mapa.md` (section 7). A folder with
   its own rules may get a README of a few lines. No long documentation that repeats the code.
+- **Regression test:** every defect found gets a test that fails before the fix and passes after;
+  the test stays in the project. The name describes the defect. (Turn off with `regression_tests: no`.)
 - Close with one line: what was left out or not verified.
 
 ## 3. Reading and tools
@@ -92,11 +94,12 @@ first step that solves everything:
   command rules. Agents in parallel only in areas without conflict (or in a worktree).
 - Ask for a short final report: **at most 30 lines**, only what changes the decision (what was
   delivered, test results, failures, questions). Detail stays in commits and files, not in the report.
-- **Questions and reports only at the end:** while the fronts run, work quietly — no progress reports
-  and no questions in the middle; when in doubt, follow the recommended option. When everything has
-  finished and been checked, send **one** reply with the summary of what happened and **all** the
-  questions, numbered, each with its recommendation. Exception: anything that blocks, breaks or
-  would be irreversible is reported right away.
+- **Questions and reports only at the end** (default `questions: auto`: applies to long work, with
+  several fronts or agents; a short task asks right away): while the fronts run, work quietly — no
+  progress reports and no questions in the middle; when in doubt, follow the recommended option. When
+  everything has finished and been checked, send **one** reply with the summary of what happened and
+  **all** the questions, numbered, each with its recommendation. Exception: anything that blocks,
+  breaks or would be irreversible is reported right away.
 
 ## 7. Context
 
@@ -152,6 +155,11 @@ reset. When resuming and the work is still long, schedule the next one for +5 ho
 ends, delete (CronDelete) all the runs and say so in one line. Do not ask again in the same session
 if the user has already answered.
 
+With `resume: always with agents` in the config, do not ask: when launching agents, schedule directly
+with `reset_5h` (and the weekly one, if `weekly_resume: yes` with `weekly_reset`), and only say in one
+line that resumption is on and needs the session open. With `resume: never`, do not ask and do not
+schedule.
+
 ## 9. Warning in the first reply
 
 In the first reply of a session, if it is not yet configured, add **one line** at the end (only once
@@ -164,3 +172,20 @@ How to check: is there a `PreToolUse` output-filter hook and a `statusLine` in
 `~/.claude/settings.json` or in the project's `.claude/settings.json`? If it cannot be checked
 without spending tokens, show the warning. Configure only with the user's explicit OK (examples in
 USER-GUIDE.md in the repository).
+
+## 10. User configuration
+
+At the start of the session (or when entering a project), read if they exist:
+`~/.claude/paupertas/config.md` (all projects) and then `paupertas/config.md` of the project, which
+wins over the global one. What is not there follows this skill's default. Model with all the options
+and defaults: `templates/config.md` in the Paupertas repository. Do not create the config on your own;
+if the user asks, copy the model in their language (translating the comments, if needed), keeping the
+explanation of each option.
+
+Keys (default in parentheses): `resume` (ask), `reset_5h` (in 5 hours), `weekly_resume` (no),
+`weekly_reset`; `replies` (short), `language`, `questions` (auto); `code` (full), `large_file` (400),
+`regression_tests` (yes), `focused_test`, `full_test`; `agents_at_once` (3), `min_model` (haiku),
+`max_model` (opus), `failures_to_escalate` (2), `report_max_lines` (30); `map_and_state` (create),
+`in_git` (yes), `first_reply_tip` (yes); `commits`, `commit_alone` (no), `never_touch` (folders not to
+touch nor read for no reason). A user rule in CLAUDE.md wins over the config when both speak about the
+same thing.

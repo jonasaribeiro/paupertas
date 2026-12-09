@@ -32,6 +32,12 @@ Sessões já abertas passam a usar quando forem reabertas.
 `/plugin install paupertas@jonasaribeiro` (traz as duas línguas; o passo 2 acima continua valendo,
 apontando para `paupertas:paupertas`).
 
+## Configurar (opcional)
+
+Copie [modelos/config.md](modelos/config.md) para `paupertas/config.md` no projeto (ou para
+`~/.claude/paupertas/config.md`, para todos) e troque o que quiser: retomada automática depois do limite
+(5 horas e semanal), perguntas na hora ou no fim, testes de regressão, agentes e modelos, pastas proibidas.
+
 ## O que fica com você
 
 Comandos como `/clear`, `/compact`, `/usage` e a escolha de modelo estão em
