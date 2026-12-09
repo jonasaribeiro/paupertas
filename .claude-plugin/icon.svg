@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Paupertas: tau franciscano dourado com o cordão de três nós (lilás) sobre pêssego, paleta do Pax -->
+  <rect width="1024" height="1024" rx="200" fill="#FBEDE6"/>
+  <!-- tau de pontas abertas -->
+  <path d="M196 236 Q512 286 828 236 L812 300 Q804 352 812 404 Q660 380 562 384 L590 812 Q512 834 434 812 L462 384 Q364 380 212 404 Q220 352 212 300 Z"
+        fill="#C9A15A" stroke="#A97E35" stroke-width="12" stroke-linejoin="round"/>
+  <!-- cordão amarrado no tau, caindo com três nós -->
+  <path d="M452 430 Q512 452 572 430" fill="none" stroke="#9C88C8" stroke-width="20" stroke-linecap="round"/>
+  <path d="M566 436 C640 470 610 540 640 600 C668 656 640 708 660 770 C670 800 664 830 672 856"
+        fill="none" stroke="#9C88C8" stroke-width="20" stroke-linecap="round"/>
+  <g fill="#9C88C8" stroke="#7E6AAE" stroke-width="6">
+    <ellipse cx="626" cy="520" rx="24" ry="30"/>
+    <ellipse cx="648" cy="640" rx="24" ry="30"/>
+    <ellipse cx="662" cy="762" rx="24" ry="30"/>
+  </g>
+</svg>
