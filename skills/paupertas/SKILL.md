@@ -55,6 +55,11 @@ degrau que resolve tudo:
   que faz tudo com um comando, para não gastar raciocínio nela de novo. Crie só com o ok do usuário;
   registre o script e o comando no `mapa.md` e, nas próximas vezes, rode o script em vez de refazer
   os passos. Não vale para tarefa de uma vez só nem quando o script custaria mais que o que poupa.
+- **Skill do projeto para o que exige critério:** se um tipo de trabalho que pede julgamento
+  (animação, design, texto, arte) volta várias vezes ou precisa ser refeito por qualidade, proponha
+  pesquisar skills já publicadas e boas práticas do assunto na internet, no contexto do que foi
+  pedido, e condensar o que serve numa skill do projeto. Pesquise e crie só com o ok do usuário.
+  Script é para passos mecânicos; skill, para fazer melhor o que depende de critério.
 - Feche com uma linha: o que ficou de fora ou não foi verificado.
 
 ## 3. Leitura e ferramentas
@@ -136,6 +141,19 @@ escritos para o Claude, não para pessoas:
 
 Se o projeto já tem algo equivalente (ex.: mapa no CLAUDE.md, plano com estado), aponte para ele no
 `mapa.md` em vez de duplicar. A pasta pode ir para o git (ajuda outras máquinas e sessões).
+
+### Erros já resolvidos
+
+Quando um comando ou caminho falhou e a solução foi achada, anote em duas linhas: o que não funciona
+e o que funciona. Guarde pelo alcance, para só entrar no contexto quando servir:
+
+- vale para certos arquivos → `.claude/rules/<assunto>.md` do projeto, com `paths:` no frontmatter
+  (lista de globs); o Claude Code só carrega quando mexe nesses arquivos;
+- vale para o projeto todo → `paupertas/mapa.md`;
+- vale para qualquer projeto → memória do usuário.
+
+Antes de anotar, procure se já existe registro do assunto e atualize em vez de duplicar. Erro de
+digitação e falha de uma vez só não se anotam.
 
 ## 8. Trabalho grande: retomar sozinho depois do limite
 

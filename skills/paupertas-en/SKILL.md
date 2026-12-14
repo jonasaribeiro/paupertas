@@ -56,6 +56,11 @@ first step that solves everything:
   so no reasoning is spent on it again. Create it only with the user's OK; record the script and its
   command in `mapa.md` and, next time, run the script instead of redoing the steps. Not for one-off
   tasks, nor when the script would cost more than it saves.
+- **Project skill for what takes judgment:** if a kind of work that calls for judgment (animation,
+  design, writing, art) keeps coming back or has to be redone for quality, propose searching the
+  web for published skills and good practices on the subject, in the context of what was asked, and
+  condensing what fits into a project skill. Search and create only with the user's OK. A script is
+  for mechanical steps; a skill, for doing better what depends on judgment.
 - Close with one line: what was left out or not verified.
 
 ## 3. Reading and tools
@@ -141,6 +146,19 @@ for Claude, not for people:
 If the project already has something equivalent (e.g., a map in CLAUDE.md, a plan with a state),
 point to it in `mapa.md` instead of duplicating. The folder may be committed to git (it helps other
 machines and sessions).
+
+### Errors already solved
+
+When a command or approach failed and the fix was found, note it in two lines: what does not work
+and what does. Store it by reach, so it only enters the context when useful:
+
+- applies to certain files → the project's `.claude/rules/<topic>.md`, with `paths:` in the
+  frontmatter (a list of globs); Claude Code only loads it when working on those files;
+- applies to the whole project → `paupertas/mapa.md`;
+- applies to any project → the user's memory.
+
+Before noting, check whether the topic is already recorded and update it instead of duplicating.
+Typos and one-off failures are not noted.
 
 ## 8. Long work: resuming on its own after the limit
 
