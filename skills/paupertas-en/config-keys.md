@@ -1,0 +1,13 @@
+# Config keys (default in parentheses)
+
+`resume` (ask), `reset_5h` (in 5 hours), `weekly_resume` (no), `weekly_reset`; `replies` (short),
+`language`, `questions` (auto); `code` (full), `large_file` (400), `regression_tests` (yes),
+`focused_test`, `full_test`; `agents_at_once` (3), `min_model` (haiku), `max_model` (opus),
+`failures_to_escalate` (2), `report_max_lines` (30); `map_and_state` (create), `in_git` (yes),
+`first_reply_tip` (yes); `commits`, `commit_alone` (no), `never_touch` (folders not to touch nor read
+for no reason).
+
+Do not create the config on your own; if the user asks, copy the model (`templates/config.md` in the
+Paupertas repository) in their language, translating the comments if needed and keeping the
+explanation of each option. A user rule in CLAUDE.md wins over the config when both speak about the
+same thing.
