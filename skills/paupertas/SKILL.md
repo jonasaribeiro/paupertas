@@ -49,6 +49,12 @@ degrau que resolve tudo:
   própria pode ganhar um README de poucas linhas. Nada de documentação longa que repete o código.
 - **Teste de regressão:** todo defeito encontrado ganha um teste que falha antes da correção e passa
   depois; o teste fica no projeto. O nome descreve o defeito. (Desliga com `testes_regressao: não`.)
+- **Automatize o recorrente:** se um processo de vários passos se repete por natureza (gerar build,
+  montar pasta, empacotar, publicar) ou se você percebe que está refazendo a mesma sequência (o
+  `mapa.md` ou o `estado.md` mostram que já foi feita), proponha transformá-la num script do projeto
+  que faz tudo com um comando, para não gastar raciocínio nela de novo. Crie só com o ok do usuário;
+  registre o script e o comando no `mapa.md` e, nas próximas vezes, rode o script em vez de refazer
+  os passos. Não vale para tarefa de uma vez só nem quando o script custaria mais que o que poupa.
 - Feche com uma linha: o que ficou de fora ou não foi verificado.
 
 ## 3. Leitura e ferramentas
@@ -58,7 +64,7 @@ degrau que resolve tudo:
 - Edite com Edit; reescrever o arquivo todo só quando a maior parte muda.
 - Não releia arquivo logo depois de editar: a ferramenta já falhou se não deu certo.
 - Chamadas independentes vão juntas na mesma resposta.
-- Prefira a CLI que já existe (`gh`, `git`, `pnpm`) a carregar ferramenta nova.
+- Prefira a CLI que já existe (`gh`, `git`) a carregar ferramenta nova.
 - Imagem e PDF só quando necessários: acumulados, deixam a sessão mais lenta e cara.
 
 ## 4. Saída de comandos
@@ -114,7 +120,7 @@ escritos para o Claude, não para pessoas:
 
 - **`paupertas/mapa.md`** — onde fica cada coisa: pasta → o quê; e principalmente **o que já existe
   para reaproveitar** (funções utilitárias, componentes, serviços, padrões, com caminho e uma linha
-  do que fazem); comandos de teste e build. Consulte antes de escrever código novo e antes de
+  do que fazem); comandos de teste e build; scripts de automação e quando usar cada um. Consulte antes de escrever código novo e antes de
   explorar o projeto. Atualize quando criar algo reaproveitável, pasta ou módulo novo. Alvo: até
   ~150 linhas; se crescer, resuma.
 - **`paupertas/estado.md`** — para retomar sem reexplorar: objetivo atual, o que já foi feito, o que
@@ -161,10 +167,10 @@ Na primeira resposta de uma sessão, se ainda não estiver configurado, acrescen
 (só uma vez por sessão; não repita se o usuário já recusou ou se já existe):
 
 > Dica: dá para economizar mais com um hook que filtra a saída de testes e uma barra de status com o
-> uso do contexto — mexe no `settings.json`, só com a sua liberação.
+> uso do contexto — mexe nas configurações do Claude Code, só com a sua liberação.
 
-Como saber: há hook `PreToolUse` de filtro de saída e `statusLine` em `~/.claude/settings.json` ou
-no `.claude/settings.json` do projeto? Se não der para conferir sem gastar, mostre o aviso.
+Como saber: há hook `PreToolUse` de filtro de saída e `statusLine` nas configurações do Claude Code
+(do usuário ou do projeto)? Se não der para conferir sem gastar, mostre o aviso.
 Configurar só com o ok explícito do usuário (exemplos no GUIA-DO-USUARIO.md do repositório).
 
 ## 10. Configuração do usuário

@@ -21,8 +21,8 @@ only the value after the colon; what comes after `#` is an explanation.
 - code: full                      # how much to cut what was not asked: lite = a little (critical system) | full = default | ultra = the most (prototype)
 - large_file: 400                 # a file with more lines than that is split by subject when it is changed; "off" to not split
 - regression_tests: yes           # yes = every defect found gets a test that fails before the fix and stays in the project | no
-- focused_test:                   # command to run a single test (e.g. pnpm vitest run <file>); empty = Claude finds out
-- full_test:                      # command for the whole suite (e.g. pnpm test); empty = Claude finds out
+- focused_test:                   # command to run a single test; empty = Claude finds out
+- full_test:                      # command for the whole suite; empty = Claude finds out
 
 ## Agents
 - agents_at_once: 3               # maximum number of agents running in parallel

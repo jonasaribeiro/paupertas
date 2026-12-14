@@ -21,8 +21,8 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 - codigo: full                    # o quanto cortar o que não foi pedido: lite = pouco (sistema crítico) | full = padrão | ultra = o máximo (protótipo)
 - arquivo_grande: 400             # arquivo com mais linhas que isso é dividido por assunto quando for mexido; "desligado" para não dividir
 - testes_regressao: sim           # sim = todo defeito achado ganha um teste que falha antes da correção e fica no projeto | não
-- teste_focado:                   # comando para rodar um teste só (ex.: pnpm vitest run <arquivo>); vazio = o Claude descobre
-- teste_completo:                 # comando da suíte inteira (ex.: pnpm test); vazio = o Claude descobre
+- teste_focado:                   # comando para rodar um teste só; vazio = o Claude descobre
+- teste_completo:                 # comando da suíte inteira; vazio = o Claude descobre
 
 ## Agentes
 - agentes_ao_mesmo_tempo: 3       # máximo de agentes rodando em paralelo

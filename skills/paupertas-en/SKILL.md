@@ -32,7 +32,7 @@ first step that solves everything:
 1. Does it need to exist? Cut any option, feature or "for later" that nobody asked for; mention it
    in one line.
 2. Does it already exist in the project (function, component, pattern)? Use it the same way.
-3. Is it in the standard library, a platform feature or an already-installed dependency? Use it.
+3. Is it in the standard library, a platform feature or a dependency the project already has? Use it.
    Do not add a dependency for a few lines.
 4. Only then: the minimum code that works.
 
@@ -50,6 +50,12 @@ first step that solves everything:
   its own rules may get a README of a few lines. No long documentation that repeats the code.
 - **Regression test:** every defect found gets a test that fails before the fix and passes after;
   the test stays in the project. The name describes the defect. (Turn off with `regression_tests: no`.)
+- **Automate what recurs:** if a multi-step process repeats by nature (build, assemble a folder,
+  package, publish) or you notice you are redoing the same sequence (`mapa.md` or `estado.md` shows
+  it was done before), propose turning it into a project script that does it all with one command,
+  so no reasoning is spent on it again. Create it only with the user's OK; record the script and its
+  command in `mapa.md` and, next time, run the script instead of redoing the steps. Not for one-off
+  tasks, nor when the script would cost more than it saves.
 - Close with one line: what was left out or not verified.
 
 ## 3. Reading and tools
@@ -60,7 +66,7 @@ first step that solves everything:
 - Do not reread a file right after editing it: the tool already reports a failure if the edit did
   not work.
 - Independent calls go together in the same response.
-- Prefer a CLI that already exists (`gh`, `git`, `pnpm`) over loading a new tool.
+- Prefer a CLI that already exists (`gh`, `git`) over loading a new tool.
 - Images and PDFs only when necessary: accumulated, they make the session slower and more expensive.
 
 ## 4. Command output
@@ -117,7 +123,7 @@ for Claude, not for people:
 
 - **`paupertas/mapa.md`** — where each thing is: folder → what; and above all **what already exists
   to reuse** (utility functions, components, services, patterns, with path and one line on what they
-  do); build and test commands. Consult it before writing new code and before exploring the project.
+  do); build and test commands; automation scripts and when to use each. Consult it before writing new code and before exploring the project.
   Update it when you create something reusable, or a new folder or module. Target: up to ~150
   lines; if it grows, summarize.
 - **`paupertas/estado.md`** — to resume without exploring again: current goal, what has already been
@@ -166,10 +172,10 @@ In the first reply of a session, if it is not yet configured, add **one line** a
 per session; do not repeat it if the user has already declined or if it already exists):
 
 > Tip: you can save even more with a hook that filters test output and a status bar showing context
-> usage — it changes `settings.json`, and only with your go-ahead.
+> usage — it changes the Claude Code settings, and only with your go-ahead.
 
-How to check: is there a `PreToolUse` output-filter hook and a `statusLine` in
-`~/.claude/settings.json` or in the project's `.claude/settings.json`? If it cannot be checked
+How to check: is there a `PreToolUse` output-filter hook and a `statusLine` in the Claude Code
+settings (user or project)? If it cannot be checked
 without spending tokens, show the warning. Configure only with the user's explicit OK (examples in
 USER-GUIDE.md in the repository).
 
