@@ -94,6 +94,12 @@ degrau que resolve tudo:
 - **Subir de nível em vez de insistir:** duas falhas na mesma tarefa → a próxima tentativa vai um
   modelo acima (Haiku → Sonnet → Opus), nunca o mesmo de novo. Defeito que volta depois de
   "corrigido" já conta como falha bastante: a próxima correção sobe um nível na primeira vez.
+- **O que conta como falha:** teste vermelho ou build quebrado é falha, sem ler mais nada. Teste verde
+  não prova acerto: revise só o diff do agente, com atenção a regra de negócio, segurança e dados.
+- **Ao subir, passe o que já se sabe:** o pedido ao modelo acima leva o que foi tentado, o erro e o
+  que já foi descoberto, para ele não explorar tudo de novo.
+- **Lembre o nível:** tipo de tarefa que precisou subir vai para o `mapa.md` ("migração do banco:
+  Opus"); da próxima vez, o agente já começa nesse modelo.
 - Pedido completo ao agente: objetivo, arquivos, limites, pastas proibidas, testes esperados,
   regras de comando do usuário. Agentes em paralelo só em áreas sem conflito (ou em worktree).
 - Peça relatório final curto: **no máximo 30 linhas**, só o que muda a decisão (o que entregou,
