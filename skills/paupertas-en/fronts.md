@@ -9,7 +9,7 @@ Config `supervisor_mode`: `yes` (default) = work that takes more than two or thr
   for each. One agent is enough when the parts depend on each other.
 - **One owner per file.** A shared file (index, translation, version file) belongs to a single agent or to
   the main conversation, when merging. In parallel on the same repository, use a worktree.
-- **Model always set:** Haiku only for mechanical, well-bounded tasks; Sonnet to implement with a clear
+- **Model always set:** check `paupertas/modelos.md` first, if it exists. With no record: Haiku only for mechanical, well-bounded tasks; Sonnet to implement with a clear
   specification, for research and for texts; Opus for security, authentication, synchronization, hard
   bugs and open-ended tasks. Do not launch agent teams or flows with dozens of them unless asked.
 
@@ -45,5 +45,5 @@ if the user allowed committing, protect the work from an interruption.
 - **Two failures on the same task:** do not insist. Launch a new agent, with a clean context, one model up
   (Haiku → Sonnet → Opus) and the request rewritten with what was tried, the error and what was found.
   A defect that comes back after being "fixed" moves up the first time.
-- **Remember the level:** a kind of task that had to move up goes into `mapa.md` ("database migration:
-  Opus").
+- **Remember the level:** the model that failed and the one that did the job go into
+  `paupertas/modelos.md`.

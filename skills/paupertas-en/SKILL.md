@@ -92,8 +92,8 @@ each other go to a single agent, in sequence. Before launching the first agent, 
 Created when useful. Short files, written for Claude:
 
 - **`mapa.md`** (map) — only what reading the code does not quickly show: what already exists to reuse,
-  commands that are not obvious, scripts and when to use them, pitfalls, the right model per kind of
-  task. No description of folders. Target: up to ~100 lines.
+  commands that are not obvious, scripts and when to use them, pitfalls. No description of folders.
+  Target: up to ~100 lines.
 - **`estado.md`** (state) — goal, done, running, next step, pending decisions. Update it at every step of
   long work; when resuming, read it first. At the end, leave 2 or 3 lines.
 
@@ -109,4 +109,5 @@ Files in the same folder as this skill, read once per session:
 - a command failed and you found the fix → `errors.md`;
 - a Windows computer, before the first command with more than one line → `windows.md`;
 - work that may use up the usage limit, or `resume` in the config → `resume.md`;
+- a round of agents finished, or the model for a kind of task is about to change → `calibration.md`;
 - the user wants to create or change the config → `config-keys.md`.

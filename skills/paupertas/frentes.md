@@ -9,7 +9,7 @@ Config `modo_supervisor`: `sim` (padrão) = serviço que passa de duas ou três 
   novo em cada uma. Um agente basta quando as partes dependem uma da outra.
 - **Um dono por arquivo.** Arquivo compartilhado (índice, tradução, arquivo de versões) fica com um agente
   só ou com a conversa principal, ao juntar. Em paralelo no mesmo repositório, use worktree.
-- **Modelo sempre definido:** Haiku só para tarefa mecânica e bem delimitada; Sonnet para implementar com
+- **Modelo sempre definido:** veja antes o `paupertas/modelos.md`, se existir. Sem registro: Haiku só para tarefa mecânica e bem delimitada; Sonnet para implementar com
   especificação clara, pesquisa e textos; Opus para segurança, autenticação, sincronização, bug difícil
   e tarefa aberta. Não lance equipes de agentes nem fluxos com dezenas deles sem o usuário pedir.
 
@@ -45,4 +45,4 @@ usuário permitiu commit, protegem o trabalho de uma interrupção.
 - **Duas falhas na mesma tarefa:** não insista. Lance um agente novo, com contexto limpo, um modelo acima
   (Haiku → Sonnet → Opus) e o pedido reescrito com o que foi tentado, o erro e o que já se descobriu.
   Defeito que volta depois de "corrigido" sobe na primeira vez.
-- **Lembre o nível:** tipo de tarefa que precisou subir vai para o `mapa.md` ("migração do banco: Opus").
+- **Lembre o nível:** o modelo que falhou e o que deu conta vão para o `paupertas/modelos.md`.

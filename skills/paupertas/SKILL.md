@@ -88,8 +88,8 @@ para um agente só, em sequência. Antes de lançar o primeiro agente, leia `fre
 Criada quando for útil. Arquivos curtos, escritos para o Claude:
 
 - **`mapa.md`** — só o que não se descobre rápido lendo o código: o que já existe para reaproveitar,
-  comandos que não são óbvios, scripts e quando usar, armadilhas, modelo certo por tipo de tarefa. Sem
-  descrição de pastas. Alvo: até ~100 linhas.
+  comandos que não são óbvios, scripts e quando usar, armadilhas. Sem descrição de pastas. Alvo: até
+  ~100 linhas.
 - **`estado.md`** — objetivo, feito, rodando, próximo passo, decisões pendentes. Atualize a cada etapa de
   trabalho longo; ao retomar, leia primeiro. No fim, deixe 2 ou 3 linhas.
 
@@ -105,4 +105,5 @@ Arquivos na mesma pasta desta skill, lidos uma vez por sessão:
 - um comando falhou e você achou a solução → `erros.md`;
 - computador com Windows, antes do primeiro comando com mais de uma linha → `windows.md`;
 - trabalho que pode esgotar o limite de uso, ou `retomada` no config → `retomada.md`;
+- terminou uma rodada de agentes, ou vai mudar o modelo de um tipo de tarefa → `calibragem.md`;
 - o usuário quer criar ou mudar o config → `chaves-config.md`.

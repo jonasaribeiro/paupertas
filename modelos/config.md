@@ -37,6 +37,8 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 - modelo_minimo: haiku            # modelo mais barato que os agentes podem usar: haiku | sonnet | opus
 - modelo_maximo: opus             # modelo mais caro permitido: haiku | sonnet | opus (fable só se você pedir)
 - falhas_para_subir: 2            # falhas na mesma tarefa antes de tentar com um modelo acima
+- calibrar_modelo: perguntar      # tipo de tarefa que sempre dá certo pode ir para um modelo menor: perguntar = propõe e mostra a economia prevista | sozinho = testa e avisa | não
+- acertos_para_baixar: 5          # acertos seguidos antes de propor um modelo menor
 - relatorio_max_linhas: 30        # tamanho máximo do relatório que cada agente devolve
 
 ## Arquivos da Paupertas

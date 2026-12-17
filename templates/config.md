@@ -37,6 +37,8 @@ only the value after the colon; what comes after `#` is an explanation.
 - min_model: haiku                # cheapest model the agents may use: haiku | sonnet | opus
 - max_model: opus                 # most expensive model allowed: haiku | sonnet | opus (fable only if you ask)
 - failures_to_escalate: 2         # failures on the same task before trying again with a model one level up
+- calibrate_model: ask            # a kind of task that always works may go to a smaller model: ask = proposes it and shows the expected saving | on its own = tries it and says so | no
+- successes_to_lower: 5           # successes in a row before proposing a smaller model
 - report_max_lines: 30            # maximum size of the report each agent returns
 
 ## Paupertas files
