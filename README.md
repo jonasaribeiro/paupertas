@@ -5,8 +5,8 @@
 *Paupertas* é "pobreza" em latim: o voto franciscano de viver com pouco, sem desperdício.
 
 Skill para o [Claude Code](https://code.claude.com) que deixa toda sessão mais econômica em tokens sem
-perder qualidade: respostas curtas e diretas, a menor mudança de código que resolve tudo, leitura e saída
-de comando enxutas, subagentes só quando compensam.
+perder qualidade: menos passos, conversa menor, respostas diretas e a menor mudança de código que resolve
+tudo. O serviço maior vai para agentes, e a conversa fica livre para você. Tudo pode ser desligado.
 
 Escrita do zero, inspirada nas ideias de [caveman](https://github.com/JuliusBrussee/caveman) (respostas
 curtas) e [ponytail](https://github.com/DietrichGebert/ponytail) (menor mudança de código), mais as
@@ -23,7 +23,7 @@ recomendações oficiais de [custos](https://code.claude.com/docs/en/costs) e
    ## Paupertas: economia de tokens (sempre)
    Em toda sessão, desde a primeira resposta, siga a skill **paupertas**
    (`~/.claude/skills/paupertas/SKILL.md`), sem esperar pedido. Desliga com "modo normal".
-   Inclua as regras dela nos pedidos aos subagentes.
+   Nos pedidos aos subagentes, inclua só as regras que valem para a tarefa.
    ```
 
 Sessões já abertas passam a usar quando forem reabertas.
@@ -36,7 +36,8 @@ apontando para `paupertas:paupertas`).
 
 Copie [modelos/config.md](modelos/config.md) para `paupertas/config.md` no projeto (ou para
 `~/.claude/paupertas/config.md`, para todos) e troque o que quiser: retomada automática depois do limite
-(5 horas e semanal), perguntas na hora ou no fim, testes de regressão, agentes e modelos, pastas proibidas.
+(5 horas e semanal), modo supervisor, perguntas na hora ou no fim, links de prévia, testes de regressão, agentes e modelos,
+pastas proibidas.
 
 ## O que fica com você
 

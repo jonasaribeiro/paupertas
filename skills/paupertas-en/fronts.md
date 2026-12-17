@@ -1,27 +1,49 @@
-# Several fronts with agents (and agent failures)
+# Supervisor mode: how to use agents
 
-- The main conversation only talks to the user, decides, distributes, reviews and integrates.
-  Repetitive work or work with long output goes to an agent.
-- Split by type of service, in parallel, each agent on the cheapest model that can do the job:
-  research and simple texts in Haiku/Sonnet, implementation with a clear specification in Sonnet,
-  security, authentication, synchronization and hard bugs already in Opus.
-- **Move up a level instead of insisting:** two failures on the same task → the next attempt goes
-  one model up (Haiku → Sonnet → Opus), never the same model again. A defect that comes back after
-  being "fixed" already counts as a serious failure: the next fix goes up a level the first time.
-- **What counts as failure:** a red test or a broken build is a failure, with no further reading. A
-  green test does not prove it right: review only the agent's diff, watching business rules,
-  security and data.
-- **When moving up, pass on what is known:** the request to the higher model carries what was tried,
-  the error and what was found, so it does not explore everything again.
-- **Remember the level:** a kind of task that had to move up goes into `mapa.md` ("database
-  migration: Opus"); next time, the agent already starts on that model.
-- Complete request to the agent: goal, files, limits, forbidden folders, expected tests, the user's
-  command rules. Agents in parallel only in areas without conflict (or in a worktree).
-- Ask for a short final report: **at most 30 lines**, only what changes the decision (what was
-  delivered, test results, failures, questions). Detail stays in commits and files, not in the report.
-- **Questions and reports only at the end** (default `questions: auto`: applies to long work, with
-  several fronts or agents; a short task asks right away): while the fronts run, work quietly — no
-  progress reports and no questions in the middle; when in doubt, follow the recommended option. When
-  everything has finished and been checked, send **one** reply with the summary of what happened and
-  **all** the questions, numbered, each with its recommendation. Exception: anything that blocks,
-  breaks or would be irreversible is reported right away.
+Config `supervisor_mode`: `yes` (default) = work that takes more than two or three calls goes to an agent;
+`always` = even small work goes; `no` = everything in the conversation, an agent only for very long output.
+
+## Handing out
+
+- **One delivery per agent.** The context grows at every step: long work becomes stages, with a new agent
+  for each. One agent is enough when the parts depend on each other.
+- **One owner per file.** A shared file (index, translation, version file) belongs to a single agent or to
+  the main conversation, when merging. In parallel on the same repository, use a worktree.
+- **Model always set:** Haiku only for mechanical, well-bounded tasks; Sonnet to implement with a clear
+  specification, for research and for texts; Opus for security, authentication, synchronization, hard
+  bugs and open-ended tasks. Do not launch agent teams or flows with dozens of them unless asked.
+
+## A request ready to start
+
+The agent should not spend steps finding its way. Write in the request:
+
+- the goal, what counts as done and how to verify it (exact command);
+- the absolute root folder, the files and lines that matter, what is already known;
+- limits: what not to touch, forbidden folders;
+- **only the rules that apply to that task**, in a few lines, instead of telling it to read rule files;
+- tools the agent may not have, and to wait for a long command in the background;
+- the format of the reply: at most 30 lines, with what was delivered, what was tested, failures and
+  doubts. Detail stays in files. Any file the user needs to see comes back with its path, to become a link.
+
+**Handover by file:** the agent writes down what it found and the next one reads only that. Small commits,
+if the user allowed committing, protect the work from an interruption.
+
+## While they run
+
+- The conversation goes on: answer questions, note new requests, adjust the direction. Do not redo here
+  what the agent is doing.
+- Do not send a progress report with nothing new. A doubt in long work follows the recommendation and
+  stays in `estado.md` for the end; what blocks, breaks or is irreversible is reported right away.
+- At the end, **one** reply: what happened, what was decided by recommendation and the remaining
+  questions, numbered.
+
+## Reviewing and handling failure
+
+- A red test or a broken build is a failure, with no further reading. A green test does not prove it
+  right: review only the diff, watching business rules, security and data. Do not launch another agent
+  just to check what a command checks.
+- **Two failures on the same task:** do not insist. Launch a new agent, with a clean context, one model up
+  (Haiku → Sonnet → Opus) and the request rewritten with what was tried, the error and what was found.
+  A defect that comes back after being "fixed" moves up the first time.
+- **Remember the level:** a kind of task that had to move up goes into `mapa.md` ("database migration:
+  Opus").

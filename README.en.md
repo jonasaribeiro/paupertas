@@ -5,8 +5,9 @@
 *Paupertas* is Latin for "poverty": the Franciscan vow of living with little, without waste.
 
 A skill for [Claude Code](https://code.claude.com) that makes every session more economical in tokens
-without losing quality: short, direct answers, the smallest code change that solves everything, lean
-reads and command output, and subagents only when they are worth it.
+without losing quality: fewer steps, a smaller conversation, direct answers and the smallest code change
+that solves everything. Bigger work goes to agents, and the conversation stays free for you. Everything
+can be turned off.
 
 Written from scratch, inspired by the ideas of [caveman](https://github.com/JuliusBrussee/caveman) (short
 answers) and [ponytail](https://github.com/DietrichGebert/ponytail) (smallest code change), plus the
@@ -23,7 +24,7 @@ official [costs](https://code.claude.com/docs/en/costs) and
    ## Paupertas: token saving (always)
    In every session, from the first reply, follow the **paupertas-en** skill
    (`~/.claude/skills/paupertas-en/SKILL.md`), without waiting for a request. Turn it off with "normal mode".
-   Include its rules in requests to subagents.
+   In requests to subagents, include only the rules that apply to the task.
    ```
 
 Sessions that are already open start using it when they are reopened.
@@ -36,8 +37,8 @@ Sessions that are already open start using it when they are reopened.
 
 Copy [templates/config.md](templates/config.md) to `paupertas/config.md` in the project (or to
 `~/.claude/paupertas/config.md`, for all projects) and change whatever you want: automatic resume after
-the limit (5 hours and weekly), questions right away or at the end, regression tests, agents and models,
-forbidden folders.
+the limit (5 hours and weekly), supervisor mode, questions right away or at the end, preview links,
+regression tests, agents and models, forbidden folders.
 
 ## What stays with you
 

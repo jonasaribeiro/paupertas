@@ -6,6 +6,7 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 
 ## Retomada depois do limite
 <!-- Quando o limite de uso acaba no meio de um trabalho, o Claude pode voltar sozinho depois do reset.
+     No terminal, com assinatura, o Claude Code já faz isso sozinho no limite de 5 horas.
      Só funciona com a sessão aberta e o computador ligado; ao terminar tudo, os agendamentos são apagados. -->
 - retomada: perguntar            # perguntar = pergunta no início de cada trabalho grande | sempre com agentes = liga sozinho sempre que lançar agentes | nunca = não pergunta nem agenda
 - reset_5h: daqui 5 horas         # quando o limite de 5 horas renova: "daqui 5 horas" ou um horário fixo (HH:MM)
@@ -16,6 +17,9 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 - respostas: curto                # curto = direto, sem rodeios | normal = explica mais
 - idioma: pt-BR                   # língua das respostas
 - perguntas: auto                 # auto = trabalho longo guarda as perguntas para o fim, tarefa curta pergunta na hora | no fim = sempre no fim | na hora = sempre que surgir
+- sem_resposta: recomendado      # o que fazer com pergunta que você não respondeu: recomendado = segue a recomendação (menos ação irreversível, publicação ou gasto) | perguntar = pergunta de novo
+- link_previa: sim                # sim = toda prévia ou arquivo gerado vem com link clicável, um por item | não
+- andamento: sim                  # sim = dá uma previsão ao começar trabalho longo e responde "como está?" em poucas linhas | não
 
 ## Código
 - codigo: full                    # o quanto cortar o que não foi pedido: lite = pouco (sistema crítico) | full = padrão | ultra = o máximo (protótipo)
@@ -23,8 +27,12 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 - testes_regressao: sim           # sim = todo defeito achado ganha um teste que falha antes da correção e fica no projeto | não
 - teste_focado:                   # comando para rodar um teste só; vazio = o Claude descobre
 - teste_completo:                 # comando da suíte inteira; vazio = o Claude descobre
+- conferir_pronto: sim            # sim = só diz "pronto" depois de rodar o teste ou abrir o destino, e diz o que não verificou | não
+- previa_visual: sim              # sim = trabalho visual começa por uma prévia com 2 ou 3 opções | não
+- lista_conferida: sim            # sim = cada item da sua lista volta com o que foi feito e como testar | não
 
 ## Agentes
+- modo_supervisor: sim            # sim = serviço maior vai para agentes e a conversa fica livre | sempre = até o pequeno vai | não = tudo na conversa
 - agentes_ao_mesmo_tempo: 3       # máximo de agentes rodando em paralelo
 - modelo_minimo: haiku            # modelo mais barato que os agentes podem usar: haiku | sonnet | opus
 - modelo_maximo: opus             # modelo mais caro permitido: haiku | sonnet | opus (fable só se você pedir)
@@ -32,9 +40,9 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 - relatorio_max_linhas: 30        # tamanho máximo do relatório que cada agente devolve
 
 ## Arquivos da Paupertas
-- mapa_e_estado: criar            # criar = cria paupertas/mapa.md (o que já existe para reaproveitar) e paupertas/estado.md (onde parou) | não criar
+- mapa_e_estado: criar            # criar = cria paupertas/mapa.md (o que já existe para reaproveitar, comandos e armadilhas) e paupertas/estado.md (onde parou) | não criar
 - no_git: sim                     # sim = a pasta paupertas/ vai para o git | não = entra no .gitignore
-- aviso_inicial: sim              # sim = lembra uma vez por sessão do hook de testes e da barra de status | não
+- ajuda_windows: sim              # sim = usa a lista de cuidados com comandos no Windows | não
 
 ## Commits e limites
 - commits: pt-BR, curtos          # idioma e estilo das mensagens de commit

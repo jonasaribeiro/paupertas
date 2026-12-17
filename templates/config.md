@@ -6,6 +6,7 @@ only the value after the colon; what comes after `#` is an explanation.
 
 ## Resume after the limit
 <!-- When the usage limit runs out in the middle of a big job, Claude can come back by itself after the reset.
+     In the terminal, with a subscription, Claude Code already does this on its own for the 5-hour limit.
      It only works with the session open and the computer on; when everything ends, the schedules are deleted. -->
 - resume: ask                     # ask = asks at the start of each big job | always with agents = turns on by itself whenever agents are launched | never = does not ask nor schedule
 - reset_5h: in 5 hours            # when the 5-hour limit renews: "in 5 hours" or a fixed time (HH:MM)
@@ -16,6 +17,9 @@ only the value after the colon; what comes after `#` is an explanation.
 - replies: short                  # short = direct, no detours | normal = explains more
 - language: en-US                 # language of the replies
 - questions: auto                 # auto = long work keeps the questions for the end, a short task asks right away | at the end = always at the end | right away = whenever it comes up
+- unanswered: recommended         # what to do with a question you did not answer: recommended = follows the recommendation (except irreversible actions, publishing or spending) | ask = asks again
+- preview_link: yes               # yes = every preview or generated file comes with a clickable link, one per item | no
+- progress: yes                   # yes = gives an estimate when starting long work and answers "how is it going?" in a few lines | no
 
 ## Code
 - code: full                      # how much to cut what was not asked: lite = a little (critical system) | full = default | ultra = the most (prototype)
@@ -23,8 +27,12 @@ only the value after the colon; what comes after `#` is an explanation.
 - regression_tests: yes           # yes = every defect found gets a test that fails before the fix and stays in the project | no
 - focused_test:                   # command to run a single test; empty = Claude finds out
 - full_test:                      # command for the whole suite; empty = Claude finds out
+- check_done: yes                 # yes = only says "done" after running the test or opening the destination, and says what was not verified | no
+- visual_preview: yes             # yes = visual work starts with a preview with 2 or 3 options | no
+- checked_list: yes               # yes = each item of your list comes back with what was done and how to test | no
 
 ## Agents
+- supervisor_mode: yes            # yes = bigger work goes to agents and the conversation stays free | always = even small work goes | no = everything in the conversation
 - agents_at_once: 3               # maximum number of agents running in parallel
 - min_model: haiku                # cheapest model the agents may use: haiku | sonnet | opus
 - max_model: opus                 # most expensive model allowed: haiku | sonnet | opus (fable only if you ask)
@@ -32,9 +40,9 @@ only the value after the colon; what comes after `#` is an explanation.
 - report_max_lines: 30            # maximum size of the report each agent returns
 
 ## Paupertas files
-- map_and_state: create           # create = creates paupertas/mapa.md (what already exists to reuse) and paupertas/estado.md (where it stopped) | don't create
+- map_and_state: create           # create = creates paupertas/mapa.md (what already exists to reuse, commands and pitfalls) and paupertas/estado.md (where it stopped) | don't create
 - in_git: yes                     # yes = the paupertas/ folder goes to git | no = goes into .gitignore
-- first_reply_tip: yes            # yes = reminds once per session about the test hook and the status bar | no
+- windows_help: yes               # yes = uses the list of precautions for commands on Windows | no
 
 ## Commits and limits
 - commits: English, short         # language and style of the commit messages
