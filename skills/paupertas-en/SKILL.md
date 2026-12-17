@@ -28,6 +28,11 @@ skill's default.
 - **Questions:** only what the code does not answer. Numbered, each with a recommendation; what the user
   leaves unanswered follows the recommendation, except irreversible actions, publishing or spending,
   which wait for an OK.
+  - **Before starting:** look at what is needed and ask, all at once, the questions that change the
+    direction (goal, scope, visuals, access or permission that will be missing). While waiting, get ahead
+    on what does not depend on them.
+  - **During the work:** do not interrupt. Follow the recommendation, note the doubt and ask everything at
+    the end. Only interrupt for what blocks, breaks or would redo much of the work if the choice is wrong.
 - **A link to everything they need to see:** a preview, image, document or generated file comes with a
   clickable link straight to the file, one per item, without waiting to be asked and without opening it
   yourself. Repeat the link when the subject comes back. Details in `deliveries.md`.

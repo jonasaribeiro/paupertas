@@ -16,7 +16,7 @@ only the value after the colon; what comes after `#` is an explanation.
 ## Replies
 - replies: short                  # short = direct, no detours | normal = explains more
 - language: en-US                 # language of the replies
-- questions: auto                 # auto = long work keeps the questions for the end, a short task asks right away | at the end = always at the end | right away = whenever it comes up
+- questions: auto                 # auto = what changes the direction is asked before starting, and a doubt that comes up midway waits for the end | at the end = everything at the end | right away = whenever it comes up
 - unanswered: recommended         # what to do with a question you did not answer: recommended = follows the recommendation (except irreversible actions, publishing or spending) | ask = asks again
 - preview_link: yes               # yes = every preview or generated file comes with a clickable link, one per item | no
 - progress: yes                   # yes = gives an estimate when starting long work and answers "how is it going?" in a few lines | no

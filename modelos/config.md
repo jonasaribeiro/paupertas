@@ -16,7 +16,7 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 ## Respostas
 - respostas: curto                # curto = direto, sem rodeios | normal = explica mais
 - idioma: pt-BR                   # língua das respostas
-- perguntas: auto                 # auto = trabalho longo guarda as perguntas para o fim, tarefa curta pergunta na hora | no fim = sempre no fim | na hora = sempre que surgir
+- perguntas: auto                 # auto = o que muda o rumo é perguntado antes de começar, e a dúvida que surge no meio fica para o fim | no fim = tudo no fim | na hora = sempre que surgir
 - sem_resposta: recomendado      # o que fazer com pergunta que você não respondeu: recomendado = segue a recomendação (menos ação irreversível, publicação ou gasto) | perguntar = pergunta de novo
 - link_previa: sim                # sim = toda prévia ou arquivo gerado vem com link clicável, um por item | não
 - andamento: sim                  # sim = dá uma previsão ao começar trabalho longo e responde "como está?" em poucas linhas | não

@@ -5,6 +5,7 @@ Config `modo_supervisor`: `sim` (padrão) = serviço que passa de duas ou três 
 
 ## Distribuir
 
+- **Perguntas que mudam o rumo vêm antes de lançar.** Agente que começa com dúvida de escopo refaz trabalho.
 - **Uma entrega por agente.** O contexto cresce a cada passo: serviço longo vira etapas, com um agente
   novo em cada uma. Um agente basta quando as partes dependem uma da outra.
 - **Um dono por arquivo.** Arquivo compartilhado (índice, tradução, arquivo de versões) fica com um agente
@@ -32,7 +33,7 @@ usuário permitiu commit, protegem o trabalho de uma interrupção.
 
 - A conversa continua: responda dúvidas, anote pedidos novos, ajuste o rumo. Não refaça aqui o que o
   agente está fazendo.
-- Não mande relatório de andamento sem novidade. Dúvida de trabalho longo segue a recomendação e fica
+- Não mande relatório de andamento sem novidade. Dúvida que surge no meio segue a recomendação e fica
   em `estado.md` para o fim; o que bloqueia, quebra ou é irreversível é avisado na hora.
 - No fim, **uma** resposta: o que aconteceu, o que foi decidido pela recomendação e as perguntas que
   sobraram, numeradas.

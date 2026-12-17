@@ -5,6 +5,8 @@ Config `supervisor_mode`: `yes` (default) = work that takes more than two or thr
 
 ## Handing out
 
+- **Questions that change the direction come before launching.** An agent that starts with a doubt about
+  scope redoes work.
 - **One delivery per agent.** The context grows at every step: long work becomes stages, with a new agent
   for each. One agent is enough when the parts depend on each other.
 - **One owner per file.** A shared file (index, translation, version file) belongs to a single agent or to
@@ -32,7 +34,7 @@ if the user allowed committing, protect the work from an interruption.
 
 - The conversation goes on: answer questions, note new requests, adjust the direction. Do not redo here
   what the agent is doing.
-- Do not send a progress report with nothing new. A doubt in long work follows the recommendation and
+- Do not send a progress report with nothing new. A doubt that comes up midway follows the recommendation and
   stays in `estado.md` for the end; what blocks, breaks or is irreversible is reported right away.
 - At the end, **one** reply: what happened, what was decided by recommendation and the remaining
   questions, numbered.

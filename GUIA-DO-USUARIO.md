@@ -9,6 +9,7 @@ oficial do Claude Code onde cada uma está.
 |---|---|---|
 | `/clear` entre tarefas sem relação (antes `/rename` para poder `/resume`) | todo o histórico é reenviado a cada mensagem | Costs › Manage context proactively |
 | `/compact` só entre tarefas; `/compact Foque em ...` diz o que guardar | compactar no meio perde detalhe; compactar contexto grande com cache frio é caro | Prompt caching › Compacting the conversation |
+| `/autocompact 200k` se você usa conversas longas (o padrão é 400k; o valor fica salvo) | cada passo relê a conversa inteira; compactar antes deixa todos os passos menores, mas perde detalhe mais vezes | Model configuration |
 | `/rewind` (Esc duas vezes) para abandonar um caminho errado | volta a um ponto já em cache, sem compactar | Prompt caching › Rewinding the conversation |
 | Escolher o modelo no começo da sessão; o `/effort` pode mudar quando quiser | trocar de modelo no meio refaz o cache; nos modelos atuais, trocar o esforço não | Prompt caching › Actions that invalidate the cache |
 | `/effort` baixo em tarefa simples; Opus só para arquitetura e bug difícil | thinking e modelo maior custam mais | Costs › Choose the right model |

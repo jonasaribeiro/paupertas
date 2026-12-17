@@ -26,6 +26,10 @@ projeto, que vence. O que está desligado ali não se aplica; o que não está s
   irreversível e pedido de decisão vão em frase completa.
 - **Perguntas:** só o que o código não responde. Numeradas, cada uma com a recomendação; o que o usuário
   não responder segue o recomendado, menos ação irreversível, publicação ou gasto, que esperam o ok.
+  - **Antes de começar:** olhe o necessário e faça de uma vez as perguntas que mudam o rumo (objetivo,
+    escopo, visual, acesso ou autorização que vai faltar). Enquanto espera, adiante o que não depende delas.
+  - **Durante o trabalho:** não interrompa. Siga a recomendação, anote a dúvida e pergunte tudo no fim.
+    Só interrompe o que bloqueia, quebra ou refaria boa parte do trabalho se a escolha estiver errada.
 - **Link para tudo que ele precisa ver:** prévia, imagem, documento ou arquivo gerado vai com link
   clicável direto para o arquivo, um por item, sem esperar pedido e sem abrir sozinho. Repita o link
   quando voltar ao assunto. Detalhes em `entregas.md`.
