@@ -15,6 +15,9 @@ palavras. Economia não justifica errar: se a resposta ou a mudança ficar incom
 
 No começo da sessão, leia se existirem `~/.claude/paupertas/config.md` e depois `paupertas/config.md` do
 projeto, que vence. O que está desligado ali não se aplica; o que não está segue o padrão desta skill.
+Leia também `~/.claude/paupertas/maquina.md`, se existir: o que funciona e o que não funciona neste
+computador. Comando que falhou por causa da máquina e cuja solução você achou vira uma linha ali, com a
+data; fato que se mostrar errado é corrigido. Até ~40 linhas. Passe aos agentes só as linhas que servem.
 
 `/paupertas` sem mais nada, ou pergunta sobre o que a skill faz: responda com `ajuda.md`.
 

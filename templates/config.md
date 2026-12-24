@@ -43,6 +43,7 @@ only the value after the colon; what comes after `#` is an explanation.
 - html_report: yes                # long work: yes = each stage closes with an HTML report, with the questions, deleted after it is answered and seen | no
 - cleanup: yes                    # yes = notes every temporary file in paupertas/temporarios.md and deletes it when cleared | ask = shows the list first | no
 - workspace: auto                 # folder with several projects: auto = each project with its own paupertas/ and an index at the root | no
+- machine: yes                    # yes = reads and keeps ~/.claude/paupertas/maquina.md, with what works and what does not on this computer | no
 - report_max_lines: 30            # maximum size of the report each agent returns
 
 ## Paupertas files

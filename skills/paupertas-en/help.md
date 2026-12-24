@@ -17,7 +17,7 @@ item. Do not read other files for this.
 - Picks each agent's model, moves up after 2 failures and proposes moving down when it always works.
 - Gives a clickable link to every preview and generated file.
 - Turns what repeats into a script or a project skill.
-- Notes solved errors where they only load when useful.
+- Notes solved errors where they only load when useful, and what works or not on this computer.
 - Closes each stage of long work with an HTML report, with the questions, and deletes it afterwards.
 - Notes every temporary file and cleans up when it is no longer needed.
 - In a folder with several projects, keeps an index and reads only the task's project.
@@ -33,7 +33,7 @@ item. Do not read other files for this.
 **What can be turned on and off** (in the config, or by asking)
 supervisor mode · preview links · preview with options in visual work · checking before "done" ·
 checked list of items · progress · questions (before, at the end or right away) · model calibration ·
-agent team · HTML report · temporary file cleanup · workspace with several projects · resuming after the limit · regression tests · Windows precautions
+agent team · HTML report · temporary file cleanup · workspace with several projects · machine record · resuming after the limit · regression tests · Windows precautions
 
 Config: `paupertas/config.md` in the project or `~/.claude/paupertas/config.md` for all. Ask "create the
 paupertas config" to get the model with an explanation of each option.

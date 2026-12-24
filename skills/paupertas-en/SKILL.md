@@ -15,7 +15,10 @@ words. Saving does not justify a mistake: if the answer or the change is incompl
 
 At the start of the session, read if they exist `~/.claude/paupertas/config.md` and then the project's
 `paupertas/config.md`, which wins. What is turned off there does not apply; what is missing follows this
-skill's default.
+skill's default. Also read `~/.claude/paupertas/maquina.md` (machine), if it exists: what works and what
+does not on this computer. A command that failed because of the machine, whose fix you found, becomes a
+line there, with the date; a fact that turns out wrong is corrected. Up to ~40 lines. Give agents only the
+lines that help.
 
 `/paupertas-en` with nothing else, or a question about what the skill does: reply with `help.md`.
 

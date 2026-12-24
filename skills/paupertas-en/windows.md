@@ -2,7 +2,7 @@
 
 - **Code with more than one line does not go inside the command:** quotes and blocks break. Write it to a
   temporary file with Write and run the file. The same goes for a long commit message (`commit -F`).
-- **Check once which scripting language exists** and note it in `mapa.md`. The Microsoft Store shortcut
+- **Check once which scripting language exists** and note it in `maquina.md`. The Microsoft Store shortcut
   answers in place of Python when it is not on the machine; in that case, use Node or PowerShell.
 - **One command per call, without chaining**, when the user allows commands by rule: if one part is not
   allowed, the whole command asks for permission. Use `git -C <folder>` instead of entering the folder.
