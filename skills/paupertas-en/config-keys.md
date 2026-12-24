@@ -4,7 +4,7 @@
 `language`, `questions` (auto), `unanswered` (recommended), `preview_link` (yes), `progress` (yes); `code`
 (full), `large_file` (400), `regression_tests` (yes), `focused_test`, `full_test`, `check_done` (yes);
 `visual_preview` (yes), `checked_list` (yes); `supervisor_mode` (yes), `agents_at_once` (3), `min_model`
-(haiku), `max_model` (opus), `failures_to_escalate` (2), `calibrate_model` (ask), `team` (propose), `html_report` (yes), `cleanup` (yes), `successes_to_lower` (5), `report_max_lines` (30); `map_and_state`
+(haiku), `max_model` (opus), `failures_to_escalate` (2), `calibrate_model` (ask), `team` (propose), `html_report` (yes), `cleanup` (yes), `workspace` (auto), `successes_to_lower` (5), `report_max_lines` (30); `map_and_state`
 (create), `in_git` (yes), `windows_help` (yes); `commits`, `commit_alone` (no), `never_touch` (folders not
 to touch nor read for no reason).
 

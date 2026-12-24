@@ -42,6 +42,7 @@ only the value after the colon; what comes after `#` is an explanation.
 - team: propose                   # big project: propose = suggests at the start a team of agents with roles (director, programmer, reviewer...) | no
 - html_report: yes                # long work: yes = each stage closes with an HTML report, with the questions, deleted after it is answered and seen | no
 - cleanup: yes                    # yes = notes every temporary file in paupertas/temporarios.md and deletes it when cleared | ask = shows the list first | no
+- workspace: auto                 # folder with several projects: auto = each project with its own paupertas/ and an index at the root | no
 - report_max_lines: 30            # maximum size of the report each agent returns
 
 ## Paupertas files

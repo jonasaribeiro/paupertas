@@ -101,13 +101,15 @@ Criada quando for útil. Arquivos curtos, escritos para o Claude:
 - **`estado.md`** — objetivo, feito, rodando, próximo passo, decisões pendentes. Atualize a cada etapa de
   trabalho longo; ao retomar, leia primeiro. No fim, deixe 2 ou 3 linhas.
 
-Se o projeto já tem algo equivalente, aponte para ele em vez de duplicar.
+Se o projeto já tem algo equivalente, aponte para ele em vez de duplicar. Se a pasta da sessão reúne
+vários projetos, cada um tem o seu `paupertas/`, e a raiz guarda só o índice: veja `workspace.md`.
 
 ## 6. Ler só quando a situação acontecer
 
 Arquivos na mesma pasta desta skill, lidos uma vez por sessão:
 
 - vai lançar agente, um agente falhou, ou há worktree para fechar → `frentes.md`;
+- a pasta da sessão reúne vários projetos → `workspace.md`;
 - projeto grande, com várias áreas e muitas etapas, ou o projeto já tem equipe de agentes → `equipe.md`;
 - vai entregar prévia, trabalho visual, teste manual, lista de itens do usuário ou relatório de etapa → `entregas.md`;
 - a mesma sequência de passos ou o mesmo tipo de trabalho está voltando → `recorrente.md`;

@@ -19,6 +19,7 @@ ao item. Não leia outros arquivos para isso.
 - Anota erros resolvidos onde só carregam quando servem.
 - Fecha cada etapa de trabalho longo com um relatório em HTML, com as perguntas, e apaga depois.
 - Anota todo arquivo temporário e faz a limpa quando ele deixa de servir.
+- Em pasta com vários projetos, mantém um índice e lê só o projeto da tarefa.
 - Em projeto grande, propõe uma equipe de agentes com cargos (diretor, programador, revisor...).
 
 **Como usar**
@@ -31,7 +32,7 @@ ao item. Não leia outros arquivos para isso.
 **O que dá para ligar e desligar** (no config, ou pedindo)
 modo supervisor · links de prévia · prévia com opções em trabalho visual · conferir antes de "pronto" ·
 lista de itens conferida · andamento · perguntas (antes, no fim ou na hora) · calibragem de modelo ·
-equipe de agentes · relatório em HTML · limpeza de temporários · retomada depois do limite · teste de regressão · cuidados no Windows
+equipe de agentes · relatório em HTML · limpeza de temporários · workspace com vários projetos · retomada depois do limite · teste de regressão · cuidados no Windows
 
 Config: `paupertas/config.md` no projeto ou `~/.claude/paupertas/config.md` para todos. Peça "cria o
 config da paupertas" para ter o modelo com a explicação de cada opção.

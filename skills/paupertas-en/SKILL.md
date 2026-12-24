@@ -106,13 +106,16 @@ Created when useful. Short files, written for Claude:
 - **`estado.md`** (state) — goal, done, running, next step, pending decisions. Update it at every step of
   long work; when resuming, read it first. At the end, leave 2 or 3 lines.
 
-If the project already has something equivalent, point to it instead of duplicating.
+If the project already has something equivalent, point to it instead of duplicating. If the session's
+folder gathers several projects, each one has its own `paupertas/`, and the root keeps only the index:
+see `workspace.md`.
 
 ## 6. Read only when the situation comes up
 
 Files in the same folder as this skill, read once per session:
 
 - about to launch an agent, an agent failed, or there is a worktree to close → `fronts.md`;
+- the session's folder gathers several projects → `workspace.md`;
 - a big project, with several areas and many stages, or the project already has an agent team → `team.md`;
 - about to deliver a preview, visual work, a manual test, a list of the user's items or a stage report → `deliveries.md`;
 - the same sequence of steps or the same kind of work keeps coming back → `recurring.md`;

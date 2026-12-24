@@ -4,8 +4,8 @@
 
 - Toda prévia, imagem, vídeo, documento ou página gerada vai com link clicável para o próprio arquivo,
   um por item, com nome que diz o que é. Nunca só o nome da pasta, e sem esperar o usuário pedir.
-- Formato: `[nome](caminho)`, com o caminho relativo à pasta do projeto quando o arquivo está nela;
-  fora dela, o caminho absoluto. Guarde a prévia num lugar que não some, para o link valer depois.
+- Formato: `[nome](caminho)`, com o caminho relativo à pasta em que a sessão foi aberta quando o
+  arquivo está nela; fora dela, o caminho absoluto. Guarde a prévia num lugar que não some, para o link valer depois.
 - Página interativa: se houver ferramenta para publicar página privada e o conteúdo não for sensível,
   dê o link publicado, que já abre pronto. Senão, link para o arquivo.
 - Várias prévias: lista curta, uma linha por item, para abrir em qualquer ordem. Versão nova do mesmo

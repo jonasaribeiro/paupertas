@@ -5,8 +5,8 @@
 - Every preview, image, video, document or generated page comes with a clickable link to the file itself,
   one per item, with a name that says what it is. Never just the folder name, and without waiting to be
   asked.
-- Format: `[name](path)`, with the path relative to the project folder when the file is in it; outside it,
-  the absolute path. Keep the preview somewhere that does not vanish, so the link still works later.
+- Format: `[name](path)`, with the path relative to the folder where the session was opened when the file is
+  in it; outside it, the absolute path. Keep the preview somewhere that does not vanish, so the link still works later.
 - Interactive page: if there is a tool to publish a private page and the content is not sensitive, give
   the published link, which opens ready to use. Otherwise, a link to the file.
 - Several previews: a short list, one line per item, to open in any order. A new version of the same item
