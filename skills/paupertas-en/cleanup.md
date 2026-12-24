@@ -30,13 +30,29 @@ goes to git, and the session's temporary folder that the system already cleans.
   before the list (`git worktree list`, old packages, old reports and previews) and show it for them to
   decide.
 
+## Worktrees and generated packages
+
+A worktree does not go away by itself, and each one carries dependencies, a build and another copy of the
+files. The front is only done after it is clean.
+
+- **As soon as the work is in the main branch**, check that `git -C <folder> status --short` is empty and
+  that the commits are there; then `git worktree remove <folder>` and `git branch -d <branch>`, and remove its line from `temporarios.md`. No need to
+  ask for the worktrees this round created. For older ones: show the list and wait for an OK.
+- **Never `--force`, and never delete the folder by hand.** If git refuses, there is work in it: keep it,
+  note it in `estado.md` and say so. An ignored file (`.env`, local database) goes without warning: save
+  first whatever exists only there.
+- **A `node_modules` that is a shortcut to another folder** (junction): remove only the shortcut first,
+  with `cmd /c rmdir <folder>\node_modules`, without `/s`, so the original project keeps its dependencies.
+- **Waiting for the user's test does not hold a worktree:** what they test is already in the main branch.
+- **Generated packages** (zip, installer, jar in `dist` or `build`): when a new one is made, keep the last
+  3, plus any the user published or asked to keep.
+
 ## How to delete without losing anything
 
 - Delete only what is on the list, with the condition met and checked. Exact path, one at a time; never
   delete by a broad pattern or the folder above.
 - First, check there is no unique work there (uncommitted changes, a file that exists only there). If
   there is, keep it and say so.
-- Worktrees follow the steps in `fronts.md`.
 - An item with no clear condition, or one you did not create: show the list and wait for an OK.
 - Once deleted, remove the line. At the end, one line: how many items and how much space was freed.
 - Do not work around a blocked delete command: ask the user.
