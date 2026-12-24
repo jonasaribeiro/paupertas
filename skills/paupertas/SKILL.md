@@ -35,6 +35,10 @@ data; fato que se mostrar errado é corrigido. Até ~40 linhas. Passe aos agente
     escopo, visual, acesso ou autorização que vai faltar). Enquanto espera, adiante o que não depende delas.
   - **Durante o trabalho:** não interrompa. Siga a recomendação, anote a dúvida e pergunte tudo no fim.
     Só interrompe o que bloqueia, quebra ou refaria boa parte do trabalho se a escolha estiver errada.
+- **Mostrar em vez de descrever** (`visual_primeiro: sim`): o que se entende melhor vendo vai em forma
+  visual — antes e depois, sequência com setas, diagrama, tabela curta para comparar. Muitos números ou
+  uma evolução viram gráfico no relatório ou na prévia, não lista. Três números simples ficam no texto.
+  No produto, a mesma ideia: detalhes em `entregas.md`.
 - **Link para tudo que ele precisa ver:** prévia, imagem, documento ou arquivo gerado vai com link
   clicável direto para o arquivo, um por item, sem esperar pedido e sem abrir sozinho. Repita o link
   quando voltar ao assunto. Detalhes em `entregas.md`.

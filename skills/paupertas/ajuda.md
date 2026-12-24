@@ -14,6 +14,7 @@ ao item. Não leia outros arquivos para isso.
 - Pergunta antes de começar o que muda o rumo; as dúvidas do meio ficam para o fim, com recomendação.
 - Manda o serviço maior para agentes e deixa a conversa livre para você (modo supervisor).
 - Escolhe o modelo de cada agente, sobe de nível depois de 2 falhas e propõe descer quando sempre dá certo.
+- Mostra em vez de descrever: antes e depois, diagrama, gráfico em vez de tabela, também no produto.
 - Dá link clicável para toda prévia e arquivo gerado.
 - Transforma o que se repete em script ou em skill do projeto.
 - Anota erros resolvidos onde só carregam quando servem, e o que funciona ou não neste computador.
@@ -30,7 +31,7 @@ ao item. Não leia outros arquivos para isso.
 - "modo normal": desliga a skill nesta sessão.
 
 **O que dá para ligar e desligar** (no config, ou pedindo)
-modo supervisor · links de prévia · prévia com opções em trabalho visual · conferir antes de "pronto" ·
+modo supervisor · mostrar em vez de descrever · links de prévia · prévia com opções em trabalho visual · conferir antes de "pronto" ·
 lista de itens conferida · andamento · perguntas (antes, no fim ou na hora) · calibragem de modelo ·
 equipe de agentes · relatório em HTML · limpeza de temporários · workspace com vários projetos · registro da máquina · retomada depois do limite · teste de regressão · cuidados no Windows
 

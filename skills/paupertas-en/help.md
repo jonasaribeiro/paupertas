@@ -15,6 +15,7 @@ item. Do not read other files for this.
   recommendation.
 - Sends bigger work to agents and keeps the conversation free for you (supervisor mode).
 - Picks each agent's model, moves up after 2 failures and proposes moving down when it always works.
+- Shows instead of describing: before and after, diagrams, charts instead of tables, also in the product.
 - Gives a clickable link to every preview and generated file.
 - Turns what repeats into a script or a project skill.
 - Notes solved errors where they only load when useful, and what works or not on this computer.
@@ -31,7 +32,7 @@ item. Do not read other files for this.
 - "normal mode": turns the skill off for this session.
 
 **What can be turned on and off** (in the config, or by asking)
-supervisor mode · preview links · preview with options in visual work · checking before "done" ·
+supervisor mode · show instead of describing · preview links · preview with options in visual work · checking before "done" ·
 checked list of items · progress · questions (before, at the end or right away) · model calibration ·
 agent team · HTML report · temporary file cleanup · workspace with several projects · machine record · resuming after the limit · regression tests · Windows precautions
 

@@ -17,7 +17,7 @@
 Em trabalho longo ou projeto grande, ao fechar uma etapa ou rodada de agentes, gere
 `paupertas/relatorio-<etapa>.html`: um arquivo só, sem dependência externa, simples.
 
-- O que foi feito, mostrado com capturas, antes e depois ou gráfico quando ajuda; o que foi verificado e
+- O que foi feito, mostrado primeiro em imagem: capturas, antes e depois, gráfico, linha do tempo; o que foi verificado e
   o que não foi; links para as prévias.
 - As perguntas pendentes, numeradas, cada uma com a recomendação e o que muda conforme a resposta.
 - Na conversa, só 2 ou 3 linhas de resumo, o link e as perguntas curtas, sem repetir o relatório.
@@ -30,6 +30,10 @@ Em trabalho longo ou projeto grande, ao fechar uma etapa ou rodada de agentes, g
   a identidade e as referências que o projeto já tem.
 - Ajuste pequeno num visual já aprovado dispensa opções.
 - Correção visual que vale para o resto vira uma linha nas diretrizes do projeto, se ele tiver.
+- **No produto, mostrar em vez de descrever:** ao criar ou mudar uma tela, cada informação importante
+  ganha um elemento que se entende sem ler — barra ou ícone em vez de número solto, cor que muda com o
+  estado, seta ou brilho no que dá para usar, gráfico em vez de tabela. Se só um texto explica, falta o
+  visual. Siga o design que o projeto já tem; o que mudaria o visual dele vira proposta.
 
 ## Teste manual
 

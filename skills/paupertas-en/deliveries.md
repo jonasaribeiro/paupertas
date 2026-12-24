@@ -18,7 +18,7 @@
 In long work or a big project, when closing a stage or a round of agents, generate
 `paupertas/report-<stage>.html`: a single file, with no external dependency, simple.
 
-- What was done, shown with screenshots, before and after or a chart when it helps; what was verified and
+- What was done, shown first as images: screenshots, before and after, charts, a timeline; what was verified and
   what was not; links to the previews.
 - The pending questions, numbered, each with its recommendation and what changes depending on the answer.
 - In the conversation, only 2 or 3 summary lines, the link and the short questions, without repeating the
@@ -32,6 +32,11 @@ In long work or a big project, when closing a stage or a round of agents, genera
   read the identity and references the project already has.
 - A small adjustment to an approved visual needs no options.
 - A visual correction that applies to the rest becomes one line in the project's guidelines, if it has any.
+- **In the product, show instead of describing:** when creating or changing a screen, each important piece
+  of information gets an element understood without reading — a bar or icon instead of a bare number, a
+  color that changes with the state, an arrow or glow on what can be used, a chart instead of a table. If
+  only text explains it, the visual is missing. Follow the design the project already has; what would
+  change its look becomes a proposal.
 
 ## Manual test
 

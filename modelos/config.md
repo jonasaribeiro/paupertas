@@ -20,6 +20,7 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 - sem_resposta: recomendado      # o que fazer com pergunta que você não respondeu: recomendado = segue a recomendação (menos ação irreversível, publicação ou gasto) | perguntar = pergunta de novo
 - link_previa: sim                # sim = toda prévia ou arquivo gerado vem com link clicável, um por item | não
 - andamento: sim                  # sim = dá uma previsão ao começar trabalho longo e responde "como está?" em poucas linhas | não
+- visual_primeiro: sim            # sim = mostra em vez de descrever (antes e depois, diagrama, gráfico em vez de tabela), nas respostas, nos relatórios e no produto | não
 
 ## Código
 - codigo: full                    # o quanto cortar o que não foi pedido: lite = pouco (sistema crítico) | full = padrão | ultra = o máximo (protótipo)

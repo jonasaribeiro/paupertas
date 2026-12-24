@@ -20,6 +20,7 @@ only the value after the colon; what comes after `#` is an explanation.
 - unanswered: recommended         # what to do with a question you did not answer: recommended = follows the recommendation (except irreversible actions, publishing or spending) | ask = asks again
 - preview_link: yes               # yes = every preview or generated file comes with a clickable link, one per item | no
 - progress: yes                   # yes = gives an estimate when starting long work and answers "how is it going?" in a few lines | no
+- visual_first: yes               # yes = shows instead of describing (before and after, diagram, chart instead of a table), in replies, reports and the product | no
 
 ## Code
 - code: full                      # how much to cut what was not asked: lite = a little (critical system) | full = default | ultra = the most (prototype)

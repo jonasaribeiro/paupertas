@@ -38,6 +38,10 @@ lines that help.
     on what does not depend on them.
   - **During the work:** do not interrupt. Follow the recommendation, note the doubt and ask everything at
     the end. Only interrupt for what blocks, breaks or would redo much of the work if the choice is wrong.
+- **Show instead of describing** (`visual_first: yes`): what is understood better by seeing goes in
+  visual form — before and after, a sequence with arrows, a diagram, a short table to compare. Many
+  numbers or a trend become a chart in the report or the preview, not a list. Three simple numbers stay in
+  the text. The same idea applies to the product: details in `deliveries.md`.
 - **A link to everything they need to see:** a preview, image, document or generated file comes with a
   clickable link straight to the file, one per item, without waiting to be asked and without opening it
   yourself. Repeat the link when the subject comes back. Details in `deliveries.md`.
