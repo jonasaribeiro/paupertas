@@ -16,6 +16,8 @@ Claude Code documentation where each one is described.
 | `/model opusplan` on a big task (plan, then implement); on a small task, a single model | Opus plans, Sonnet executes; every time you enter or leave plan mode, the model changes and the cache is redone | Model configuration |
 | `/usage` (and `f` to apply the recommendations), `/context` to see what weighs | shows cache, consumption and what fills the context | Costs |
 | `/mcp` to turn off a server you don't use | MCP tools take up context | Costs › Reduce MCP server overhead |
+| Every now and then, `/skill-doctor` to see the cost and use of each skill, and uninstall the ones you don't use | the list of skills and connectors loads in every session and every agent | Costs |
+| Turn connectors and `/fast` on or off at the start of the session, not in the middle | these changes restart the cache | Prompt caching › Actions that invalidate the cache |
 | CLAUDE.md with fewer than 200 lines; specific flows in skills | CLAUDE.md loads with every message; a skill only when used | Costs › Move instructions from CLAUDE.md to skills |
 | Specific request ("validate the input in `login` in `auth.ts`") | a vague request makes Claude read much more | Costs › Write specific prompts |
 | Plan mode (Shift+Tab) on a big task; Esc early if the direction went wrong | avoids redoing work | Costs › Work efficiently on complex tasks |

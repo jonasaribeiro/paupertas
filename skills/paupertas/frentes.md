@@ -13,6 +13,8 @@ Config `modo_supervisor`: `sim` (padrão) = serviço que passa de duas ou três 
 - **Modelo sempre definido:** veja antes o `paupertas/modelos.md`, se existir. Sem registro: Haiku só para tarefa mecânica e bem delimitada; Sonnet para implementar com
   especificação clara, pesquisa e textos; Opus para segurança, autenticação, sincronização, bug difícil
   e tarefa aberta. Não lance equipes de agentes nem fluxos com dezenas deles sem o usuário pedir.
+- **Esforço também definido** (`effort`): baixo em tarefa mecânica, o padrão no resto, alto só em bug
+  difícil ou decisão de arquitetura. O raciocínio é cobrado como texto escrito.
 
 ## Pedido pronto para começar
 

@@ -1,4 +1,4 @@
-# Context: the paupertas folder and what always loads
+# Context: the paupertas folder, the cache and what always loads
 
 ## Folder `paupertas/` at the root of the project
 
@@ -18,6 +18,12 @@ the same folder: `workspace.md`. A big project, with many sessions: layered memo
 
 Suggest `/clear`, with the progress saved in `estado.md` and `/rename` first so they can come back. It is
 better than `/compact`, which only fits a natural break. To abandon a wrong path, `/rewind`.
+
+## Not breaking the cache mid-session
+
+These restart the cache: switching model, turning a connector on or off, turning on `/fast`, turning off
+a whole tool, and compacting. Propose these changes at the start of the session or at a natural break,
+never in the middle of a task. Editing files, invoking a skill and changing effort do not break it.
 
 ## What only serves one kind of task
 

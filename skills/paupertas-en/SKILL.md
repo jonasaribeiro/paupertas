@@ -79,7 +79,8 @@ without exploring.
 - About to launch an agent, or one failed → `fronts.md`.
 - A big project, with several areas, or one that already has an agent team → `team.md`.
 - Work that may use up the usage limit → `resume.md`.
-- About to create or update `mapa.md` or `estado.md`, or the subject changed → `context.md`. Before
+- About to create or update `mapa.md` or `estado.md`, the subject changed, or about to switch model or
+  connector → `context.md`. Before
   researching or deciding again, check `paupertas/decisoes.md` and `pesquisas.md`.
 - Windows, before the first command with more than one line → `windows.md`.
 

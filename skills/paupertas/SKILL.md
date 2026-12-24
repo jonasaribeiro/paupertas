@@ -75,7 +75,8 @@ roda, acabou, falta e espera decisão, pelo que já sabe e pelo `paupertas/estad
 - Vai lançar agente, ou um falhou → `frentes.md`.
 - Projeto grande, com várias áreas, ou que já tem equipe de agentes → `equipe.md`.
 - Trabalho que pode esgotar o limite de uso → `retomada.md`.
-- Vai criar ou atualizar `mapa.md` ou `estado.md`, ou o assunto mudou → `contexto.md`. Antes de pesquisar
+- Vai criar ou atualizar `mapa.md` ou `estado.md`, o assunto mudou, ou vai trocar modelo ou conector →
+  `contexto.md`. Antes de pesquisar
   ou decidir de novo, veja `paupertas/decisoes.md` e `pesquisas.md`.
 - Windows, antes do primeiro comando com mais de uma linha → `windows.md`.
 

@@ -1,4 +1,4 @@
-# Contexto: pasta paupertas e o que carrega sempre
+# Contexto: pasta paupertas, cache e o que carrega sempre
 
 ## Pasta `paupertas/` na raiz do projeto
 
@@ -18,6 +18,12 @@ Se o projeto já tem algo equivalente, aponte para ele em vez de duplicar. Vári
 
 Sugira `/clear`, com o andamento salvo em `estado.md` e `/rename` antes para poder voltar. É melhor que
 `/compact`, que só vale num intervalo natural. Para abandonar um caminho errado, `/rewind`.
+
+## Não quebrar o cache no meio da sessão
+
+Fazem o cache recomeçar: trocar de modelo, ligar ou desligar um conector, ligar o `/fast`, desligar uma
+ferramenta inteira e compactar. Proponha essas mudanças no começo da sessão ou num intervalo natural,
+nunca no meio de uma tarefa. Editar arquivos, invocar skill e mudar o esforço não quebram.
 
 ## O que só serve a um tipo de tarefa
 

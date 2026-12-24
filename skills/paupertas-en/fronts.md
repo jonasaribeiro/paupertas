@@ -14,6 +14,8 @@ Config `supervisor_mode`: `yes` (default) = work that takes more than two or thr
 - **Model always set:** check `paupertas/modelos.md` first, if it exists. With no record: Haiku only for mechanical, well-bounded tasks; Sonnet to implement with a clear
   specification, for research and for texts; Opus for security, authentication, synchronization, hard
   bugs and open-ended tasks. Do not launch agent teams or flows with dozens of them unless asked.
+- **Effort set too** (`effort`): low for mechanical tasks, the default for the rest, high only for hard
+  bugs or architecture decisions. Thinking is billed as written output.
 
 ## A request ready to start
 
