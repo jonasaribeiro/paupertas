@@ -29,5 +29,10 @@ not ask and do not schedule.
 **A scheduled check** of any kind: the longest interval that serves, since each run rereads the
 conversation; delete it when the work is done.
 
+**Before the user goes away** (night, a trip, "going to sleep"): in a single message, ask every question
+and request every authorization and login the work will need. Run once each command that asks for
+permission, so the approval holds now, and agree on what still interrupts (accounts, money, publishing).
+What comes up later follows the recommendation and goes into `estado.md`.
+
 **Pausing on request** ("save it so we can continue later"): stop the agents in order, write in
 `estado.md` what each one did and the next step, and say in one line how to come back.

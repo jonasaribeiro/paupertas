@@ -35,7 +35,7 @@ ao item. Não leia outros arquivos para isso.
 
 **O que dá para ligar e desligar** (no config, ou pedindo)
 modo supervisor · mostrar em vez de descrever · links de prévia · prévia com opções em trabalho visual · conferir antes de "pronto" ·
-lista de itens conferida · andamento · perguntas (antes, no fim ou na hora) · calibragem de modelo ·
+lista de itens conferida · linha de resultado nos comandos · escolha em lote · andamento · perguntas (antes, no fim ou na hora) · calibragem de modelo ·
 lapidar ideia em projeto novo · equipe de agentes · relatório em HTML · limpeza de temporários · workspace com vários projetos · registro da máquina · memória de projeto grande · retomada depois do limite · teste de regressão · cuidados no Windows
 
 Config: `paupertas/config.md` no projeto ou `~/.claude/paupertas/config.md` para todos. Peça "cria o

@@ -27,5 +27,10 @@ semanal, se `retomada_semanal: sim`) e avise numa linha. Com `retomada: nunca`, 
 **Checagem agendada** de qualquer tipo: o intervalo mais longo que serve, porque cada disparo relê a
 conversa; apague quando o trabalho acabar.
 
+**Antes de o usuário se ausentar** (noite, viagem, "vou dormir"): numa mensagem só, faça todas as
+perguntas e peça todas as autorizações e logins que o trabalho vai precisar. Rode uma vez cada comando que
+pede permissão, para a liberação valer já, e combine o que ainda interrompe (conta, dinheiro, publicação).
+O que surgir depois segue a recomendação e vai para `estado.md`.
+
 **Pausar a pedido** ("salva para continuar depois"): pare os agentes em ordem, grave em `estado.md` o que
 cada um fez e o próximo passo, e diga numa linha como voltar.

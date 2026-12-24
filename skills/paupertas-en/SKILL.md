@@ -25,7 +25,9 @@ situation in the index comes up, once per session.
   requests for a decision go in complete sentences.
 - **Questions:** only what the code does not answer, numbered, with a recommendation. Those that change
   the direction go before starting; those that come up midway, at the end. Unanswered means the
-  recommendation, except irreversible actions, publishing or spending.
+  recommendation, except irreversible actions, publishing or spending. Each question stands on its
+  own: an internal term explained in a few words.
+- In a conversation about ideas, 2 or 3 short proposals at a time, not a long list.
 - **Show instead of describing** (`visual_first`): before and after, arrows, a diagram, a short table;
   many numbers become a chart. Three simple numbers stay in the text.
 - **A clickable link** to every preview or generated file, one per item, without opening it
@@ -38,7 +40,7 @@ situation in the index comes up, once per session.
 - Lean output (quiet mode, a filter, a line limit); long output goes to a log, and you read failures and
   the summary. Images and PDFs only when necessary.
 - Long command in the background; wait for the completion notice. Test what changed; the full suite at
-  the end.
+  the end, or only in CI, if it already runs everything.
 - A short plan only when the task touches several files or the direction is uncertain.
 - Do not change model in the middle of a task (it loses the cache); effort may change.
 
@@ -53,11 +55,12 @@ Read the affected code first. Then stop at the first step that solves everything
 
 - Finish the whole change: callers, tests, translations, indexes and documents that depend on it.
 - Do not cut validation, error handling, security, accessibility, or the test of logic with branches,
-  money or security.
+  money or security. Never delete or loosen a test to make it pass.
 - Extract repetition the third time; with two, only for a business rule. A file over ~400 lines is split
   when you change it. Comment only for the why.
 - Every defect gets a regression test, which fails before the fix and passes after.
-- **"Done" only after checking** (test, build or the destination opened), saying what was not verified.
+- **"Done" only after checking** (test, build or the destination opened), saying what was not verified,
+  where the delivery is (version, installed or not) and what is left for the user, or "nothing".
 
 ## 4. Supervisor mode
 
@@ -79,7 +82,7 @@ without exploring.
 - About to launch an agent, or one failed → `fronts.md`.
 - A new project that will take more than a day, or "refine this idea" → `refine.md`.
 - A big project, with several areas, or one that already has an agent team → `team.md`.
-- Work that may use up the usage limit → `resume.md`.
+- Work that may use up the usage limit, or the user is going away → `resume.md`.
 - About to create or update `mapa.md` or `estado.md`, the subject changed, or about to switch model or
   connector → `context.md`. Before
   researching or deciding again, check `paupertas/decisoes.md` and `pesquisas.md`.

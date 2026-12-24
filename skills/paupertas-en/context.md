@@ -8,7 +8,8 @@ Created when useful (`map_and_state`). Short files, written for Claude:
   commands that are not obvious, scripts and when to use them, pitfalls. No description of folders.
   Target: up to ~100 lines; if it grows, summarize.
 - **`estado.md`** (state) — goal, done, running, next step, pending decisions and the standing rules the
-  user gave. Update it at every step of long work; when resuming, read it first. At the end, leave 2 or 3
+  user gave, and the **only you can do** list (commands, sign-ups, photos, approvals), shown at the end of
+  each round. Update it at every step of long work; when resuming, read it first. At the end, leave 2 or 3
   lines.
 
 If the project already has something equivalent, point to it instead of duplicating. Several projects in

@@ -26,6 +26,8 @@ situação dele no índice acontecer, uma vez por sessão.
 - **Perguntas:** só o que o código não responde, numeradas, com recomendação. As que mudam o rumo vão
   antes de começar; as do meio, no fim. Sem resposta vale o recomendado, menos ação irreversível,
   publicação ou gasto.
+  Cada pergunta se entende sozinha: termo interno explicado em poucas palavras.
+- Em conversa de ideias, 2 ou 3 propostas curtas por vez, não uma lista longa.
 - **Mostrar em vez de descrever** (`visual_primeiro`): antes e depois, setas, diagrama, tabela curta;
   muitos números viram gráfico. Três números simples ficam no texto.
 - **Link clicável** para toda prévia ou arquivo gerado, um por item, sem abrir sozinho (`link_previa`).
@@ -36,7 +38,8 @@ situação dele no índice acontecer, uma vez por sessão.
 - Procure antes de ler e leia só o trecho. Leia antes de editar; não releia depois.
 - Saída enxuta (modo silencioso, filtro, limite de linhas); saída longa vai para log, e você lê falhas e
   resumo. Imagem e PDF só quando necessários.
-- Comando longo em segundo plano; espere o aviso de término. Teste o que mudou; a suíte inteira no fim.
+- Comando longo em segundo plano; espere o aviso de término. Teste o que mudou; a suíte inteira no fim, ou
+  só no CI, se ele já roda tudo.
 - Plano curto só quando a tarefa mexe em vários arquivos ou o rumo é incerto.
 - Não troque de modelo no meio da tarefa (perde o cache); o esforço pode mudar.
 
@@ -51,11 +54,12 @@ Leia o código afetado antes. Depois, pare no primeiro degrau que resolve tudo:
 
 - Termine a mudança inteira: chamadores, testes, traduções, índices e documentos que dependem dela.
 - Não corte validação, tratamento de erro, segurança, acessibilidade nem o teste de lógica com
-  ramificação, dinheiro ou segurança.
+  ramificação, dinheiro ou segurança. Nunca apague nem afrouxe teste para ele passar.
 - Extraia repetição na terceira vez; com duas, só se for regra de negócio. Arquivo com mais de ~400
   linhas é dividido quando você mexer nele. Comentário só para o porquê.
 - Todo defeito ganha teste de regressão, que falha antes da correção e passa depois.
-- **"Pronto" só depois de conferir** (teste, build ou o destino aberto), dizendo o que não foi verificado.
+- **"Pronto" só depois de conferir** (teste, build ou o destino aberto), dizendo o que não foi verificado,
+  onde a entrega está (versão, instalada ou não) e o que falta do usuário, ou "nada".
 
 ## 4. Modo supervisor
 
@@ -75,14 +79,15 @@ roda, acabou, falta e espera decisão, pelo que já sabe e pelo `paupertas/estad
 - Vai lançar agente, ou um falhou → `frentes.md`.
 - Projeto novo que vai levar mais de um dia, ou "lapida essa ideia" → `lapidar.md`.
 - Projeto grande, com várias áreas, ou que já tem equipe de agentes → `equipe.md`.
-- Trabalho que pode esgotar o limite de uso → `retomada.md`.
+- Trabalho que pode esgotar o limite de uso, ou o usuário vai se ausentar → `retomada.md`.
 - Vai criar ou atualizar `mapa.md` ou `estado.md`, o assunto mudou, ou vai trocar modelo ou conector →
   `contexto.md`. Antes de pesquisar
   ou decidir de novo, veja `paupertas/decisoes.md` e `pesquisas.md`.
 - Windows, antes do primeiro comando com mais de uma linha → `windows.md`.
 
 **Durante**
-- Prévia, trabalho visual, tela do produto, teste manual ou lista de itens do usuário → `entregas.md`.
+- Prévia, trabalho visual, tela do produto, teste manual, comando para o usuário rodar, painel externo
+  ou lista de itens do usuário → `entregas.md`.
 - Criou temporário, há worktree ou pacote para fechar, ou `temporarios.md` tem item de mais de 7 dias →
   `limpeza.md`.
 - Comando falhou e você achou a solução → `erros.md`.

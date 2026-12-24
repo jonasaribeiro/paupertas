@@ -1,7 +1,7 @@
 # Config keys (default in parentheses)
 
 `resume` (ask), `reset_5h` (in 5 hours), `weekly_resume` (no), `weekly_reset`; `replies` (short),
-`language`, `questions` (auto), `unanswered` (recommended), `preview_link` (yes), `progress` (yes); `code`
+`language`, `questions` (auto), `unanswered` (recommended), `preview_link` (yes), `progress` (yes), `result_line` (yes), `batch_choice` (yes); `code`
 (full), `large_file` (400), `regression_tests` (yes), `focused_test`, `full_test`, `check_done` (yes);
 `visual_preview` (yes), `checked_list` (yes); `supervisor_mode` (yes), `agents_at_once` (3), `min_model`
 (haiku), `max_model` (opus), `failures_to_escalate` (2), `calibrate_model` (ask), `refine` (suggest), `team` (propose), `html_report` (yes), `cleanup` (yes), `workspace` (auto), `machine` (yes), `visual_first` (yes), `memory` (auto), `successes_to_lower` (5), `report_max_lines` (30); `map_and_state`

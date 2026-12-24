@@ -36,7 +36,7 @@ item. Do not read other files for this.
 
 **What can be turned on and off** (in the config, or by asking)
 supervisor mode · show instead of describing · preview links · preview with options in visual work · checking before "done" ·
-checked list of items · progress · questions (before, at the end or right away) · model calibration ·
+checked list of items · result line in commands · batch choice · progress · questions (before, at the end or right away) · model calibration ·
 refine the idea in a new project · agent team · HTML report · temporary file cleanup · workspace with several projects · machine record · big project memory · resuming after the limit · regression tests · Windows precautions
 
 Config: `paupertas/config.md` in the project or `~/.claude/paupertas/config.md` for all. Ask "create the

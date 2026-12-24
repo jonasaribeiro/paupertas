@@ -19,7 +19,8 @@ Every temporary file or folder you create outside what is deleted automatically 
 The list belongs to this machine: keep it out of git (add it to `.gitignore`).
 
 In: worktrees, reports and previews that have served their purpose, downloads, extractions, generated
-packages, one-off scripts, large logs, test databases or servers. Out: what belongs to the project and
+packages, one-off scripts, large logs, test databases or servers, a page published to validate or answer
+(delete the publication too, after saving the answers in the project). Out: what belongs to the project and
 goes to git, and the session's temporary folder that the system already cleans.
 
 ## When to clean

@@ -19,7 +19,8 @@ Todo arquivo ou pasta temporária que você criar fora do que se apaga sozinho g
 A lista é desta máquina: fica fora do git (acrescente ao `.gitignore`).
 
 Entra: worktree, relatório e prévia que já cumpriram o papel, download, extração, pacote gerado, script
-de uso único, log grande, banco ou servidor de teste. Não entra: o que é do projeto e vai para o git, e
+de uso único, log grande, banco ou servidor de teste, página publicada para validar ou responder
+(apague também a publicação, depois de salvar as respostas no projeto). Não entra: o que é do projeto e vai para o git, e
 pasta temporária da sessão que o sistema já limpa.
 
 ## Quando limpar

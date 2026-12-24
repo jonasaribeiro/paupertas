@@ -30,11 +30,27 @@
 When the user is going to test, hand over what to do, the expected result and the test command or data
 ready to copy, complete, on one line, saying where to run it. What you can run yourself, run.
 
+- **A command the user runs** (`result_line`): several steps, administrator permission or another machine become a checked
+  script and a single command. The script writes the full log to a file and ends with one line
+  `RESULT: ...` (what happened and where the log is). Ask back only for that line; if you need the log,
+  read the file if you have access, instead of asking for it to be pasted.
+- **A shortcut to test:** a new product feature is born with a direct way to open its situation (a ready
+  scenario, test data, a route or a debug shortcut), which you also use to check it.
+- **External dashboard or site:** before sending the user there, see whether a connector, a command line
+  or the browser can do it for them. If not, give the exact path on screen and what to fill in.
+
 ## List of the user's items (`checked_list: yes`)
 
 Notes, corrections or requests in a list: write the items in `estado.md` before starting. At the end,
 return all of them, one per line: done, how to test; or not done, why. An item leaves the list only when
 the user confirms it or says to remove it.
+
+**Note-taking mode:** from "I'll keep sending" until "go ahead and fix", record each item and reply in
+one line, without investigating or touching code.
+
+**Batch choice** (`batch_choice`): more than ~10 items to approve or choose become a page with buttons and
+a note per item, which saves the answers to a file you read. About 20 items per page, light on a phone.
+The page goes into `temporarios.md`.
 
 "Note it for later" is only noting it in `paupertas/depois.md` (later): without starting the work and
 without a commit.

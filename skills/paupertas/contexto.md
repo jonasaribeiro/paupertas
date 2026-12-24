@@ -8,7 +8,8 @@ Criada quando for útil (`mapa_e_estado`). Arquivos curtos, escritos para o Clau
   comandos que não são óbvios, scripts e quando usar, armadilhas. Sem descrição de pastas. Alvo: até
   ~100 linhas; se crescer, resuma.
 - **`estado.md`** — objetivo, feito, rodando, próximo passo, decisões pendentes e as regras fixas que o
-  usuário deu. Atualize a cada etapa de trabalho longo; ao retomar, leia primeiro. No fim, deixe 2 ou 3
+  usuário deu, e a lista **só você pode fazer** (comandos, cadastros, fotos, aprovações), mostrada no
+  fim de cada rodada. Atualize a cada etapa de trabalho longo; ao retomar, leia primeiro. No fim, deixe 2 ou 3
   linhas.
 
 Se o projeto já tem algo equivalente, aponte para ele em vez de duplicar. Vários projetos na mesma pasta:

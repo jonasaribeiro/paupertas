@@ -19,6 +19,8 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 - perguntas: auto                 # auto = o que muda o rumo é perguntado antes de começar, e a dúvida que surge no meio fica para o fim | no fim = tudo no fim | na hora = sempre que surgir
 - sem_resposta: recomendado      # o que fazer com pergunta que você não respondeu: recomendado = segue a recomendação (menos ação irreversível, publicação ou gasto) | perguntar = pergunta de novo
 - link_previa: sim                # sim = toda prévia ou arquivo gerado vem com link clicável, um por item | não
+- linha_resultado: sim           # comando que você roda grava o log num arquivo e termina numa linha RESULTADO, a única que você manda de volta | não
+- escolha_em_lote: sim            # mais de ~10 itens para escolher viram uma página com botões | não
 - andamento: sim                  # sim = dá uma previsão ao começar trabalho longo e responde "como está?" em poucas linhas | não
 - visual_primeiro: sim            # sim = mostra em vez de descrever (antes e depois, diagrama, gráfico em vez de tabela), nas respostas, nos relatórios e no produto | não
 

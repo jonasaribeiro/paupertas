@@ -19,6 +19,8 @@ only the value after the colon; what comes after `#` is an explanation.
 - questions: auto                 # auto = what changes the direction is asked before starting, and a doubt that comes up midway waits for the end | at the end = everything at the end | right away = whenever it comes up
 - unanswered: recommended         # what to do with a question you did not answer: recommended = follows the recommendation (except irreversible actions, publishing or spending) | ask = asks again
 - preview_link: yes               # yes = every preview or generated file comes with a clickable link, one per item | no
+- result_line: yes                # a command you run writes the log to a file and ends with one RESULT line, the only one you send back | no
+- batch_choice: yes               # more than ~10 items to choose become a page with buttons | no
 - progress: yes                   # yes = gives an estimate when starting long work and answers "how is it going?" in a few lines | no
 - visual_first: yes               # yes = shows instead of describing (before and after, diagram, chart instead of a table), in replies, reports and the product | no
 
