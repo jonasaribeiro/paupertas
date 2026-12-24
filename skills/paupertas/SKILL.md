@@ -16,6 +16,8 @@ palavras. Economia não justifica errar: se a resposta ou a mudança ficar incom
 No começo da sessão, leia se existirem `~/.claude/paupertas/config.md` e depois `paupertas/config.md` do
 projeto, que vence. O que está desligado ali não se aplica; o que não está segue o padrão desta skill.
 
+`/paupertas` sem mais nada, ou pergunta sobre o que a skill faz: responda com `ajuda.md`.
+
 ## 1. Respostas
 
 - Comece pelo resultado. Sem saudação, sem repetir a pergunta, sem resumo do que já foi dito.
@@ -76,6 +78,8 @@ para um agente só, em sequência. Antes de lançar o primeiro agente, leia `fre
 - **Andamento:** ao lançar, diga quantos agentes, o que fazem e uma previsão; avise se passar muito dela.
   Quando perguntarem como está (ou `/paupertas status`), responda em poucas linhas o que roda, o que
   acabou, o que falta e o que espera decisão, pelo que já sabe e por `paupertas/estado.md`, sem explorar.
+- **Limpeza:** worktree cujo trabalho já entrou na branch principal é removido na hora, e pacote gerado
+  fica só nas 3 últimas versões. Como fazer sem perder nada: `frentes.md`.
 
 ## 5. Contexto
 
@@ -103,11 +107,13 @@ Se o projeto já tem algo equivalente, aponte para ele em vez de duplicar.
 
 Arquivos na mesma pasta desta skill, lidos uma vez por sessão:
 
-- vai lançar agente, ou um agente falhou → `frentes.md`;
+- vai lançar agente, um agente falhou, ou há worktree para fechar → `frentes.md`;
+- projeto grande, com várias áreas e muitas etapas, ou o projeto já tem equipe de agentes → `equipe.md`;
 - vai entregar prévia, trabalho visual, teste manual ou lista de itens do usuário → `entregas.md`;
 - a mesma sequência de passos ou o mesmo tipo de trabalho está voltando → `recorrente.md`;
 - um comando falhou e você achou a solução → `erros.md`;
 - computador com Windows, antes do primeiro comando com mais de uma linha → `windows.md`;
 - trabalho que pode esgotar o limite de uso, ou `retomada` no config → `retomada.md`;
 - terminou uma rodada de agentes, ou vai mudar o modelo de um tipo de tarefa → `calibragem.md`;
+- `/paupertas` sem mais nada, ou pergunta sobre o que a skill faz → `ajuda.md`;
 - o usuário quer criar ou mudar o config → `chaves-config.md`.

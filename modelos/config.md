@@ -39,6 +39,7 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 - falhas_para_subir: 2            # falhas na mesma tarefa antes de tentar com um modelo acima
 - calibrar_modelo: perguntar      # tipo de tarefa que sempre dá certo pode ir para um modelo menor: perguntar = propõe e mostra a economia prevista | sozinho = testa e avisa | não
 - acertos_para_baixar: 5          # acertos seguidos antes de propor um modelo menor
+- equipe: propor                  # projeto grande: propor = sugere no começo uma equipe de agentes com cargos (diretor, programador, revisor...) | não
 - relatorio_max_linhas: 30        # tamanho máximo do relatório que cada agente devolve
 
 ## Arquivos da Paupertas

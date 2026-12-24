@@ -17,6 +17,8 @@ At the start of the session, read if they exist `~/.claude/paupertas/config.md` 
 `paupertas/config.md`, which wins. What is turned off there does not apply; what is missing follows this
 skill's default.
 
+`/paupertas-en` with nothing else, or a question about what the skill does: reply with `help.md`.
+
 ## 1. Answers
 
 - Start with the result. No greetings, no repeating the question, no summary of what was already said.
@@ -81,6 +83,8 @@ each other go to a single agent, in sequence. Before launching the first agent, 
   well past that. When asked how it is going (or `/paupertas-en status`), answer in a few lines what is
   running, what finished, what is left and what awaits a decision, from what you already know and from
   `paupertas/estado.md`, without exploring.
+- **Cleanup:** a worktree whose work is already in the main branch is removed right away, and generated
+  packages keep only the last 3 versions. How to do it without losing anything: `fronts.md`.
 
 ## 5. Context
 
@@ -108,11 +112,13 @@ If the project already has something equivalent, point to it instead of duplicat
 
 Files in the same folder as this skill, read once per session:
 
-- about to launch an agent, or an agent failed → `fronts.md`;
+- about to launch an agent, an agent failed, or there is a worktree to close → `fronts.md`;
+- a big project, with several areas and many stages, or the project already has an agent team → `team.md`;
 - about to deliver a preview, visual work, a manual test or a list of the user's items → `deliveries.md`;
 - the same sequence of steps or the same kind of work keeps coming back → `recurring.md`;
 - a command failed and you found the fix → `errors.md`;
 - a Windows computer, before the first command with more than one line → `windows.md`;
 - work that may use up the usage limit, or `resume` in the config → `resume.md`;
 - a round of agents finished, or the model for a kind of task is about to change → `calibration.md`;
+- `/paupertas-en` with nothing else, or a question about what the skill does → `help.md`;
 - the user wants to create or change the config → `config-keys.md`.

@@ -9,7 +9,7 @@ Config `modo_supervisor`: `sim` (padrão) = serviço que passa de duas ou três 
 - **Uma entrega por agente.** O contexto cresce a cada passo: serviço longo vira etapas, com um agente
   novo em cada uma. Um agente basta quando as partes dependem uma da outra.
 - **Um dono por arquivo.** Arquivo compartilhado (índice, tradução, arquivo de versões) fica com um agente
-  só ou com a conversa principal, ao juntar. Em paralelo no mesmo repositório, use worktree.
+  só ou com a conversa principal, ao juntar. Em paralelo no mesmo repositório, use worktree, e limpe no fim.
 - **Modelo sempre definido:** veja antes o `paupertas/modelos.md`, se existir. Sem registro: Haiku só para tarefa mecânica e bem delimitada; Sonnet para implementar com
   especificação clara, pesquisa e textos; Opus para segurança, autenticação, sincronização, bug difícil
   e tarefa aberta. Não lance equipes de agentes nem fluxos com dezenas deles sem o usuário pedir.
@@ -37,6 +37,23 @@ usuário permitiu commit, protegem o trabalho de uma interrupção.
   em `estado.md` para o fim; o que bloqueia, quebra ou é irreversível é avisado na hora.
 - No fim, **uma** resposta: o que aconteceu, o que foi decidido pela recomendação e as perguntas que
   sobraram, numeradas.
+
+## Fechar a frente: limpar o que ela criou
+
+Worktree não some sozinho, e cada um leva dependências, build e outra cópia dos arquivos. A frente só
+está pronta depois de limpa.
+
+- **Assim que o trabalho entrar na branch principal**, confira que `git -C <pasta> status --short` está
+  vazio e que os commits estão nela; então `git worktree remove <pasta>` e `git branch -d <branch>`. Vale
+  sem perguntar para os worktrees que esta rodada criou. Os mais antigos: mostre a lista e espere o ok.
+- **Nunca `--force`, nem apagar a pasta à mão.** Se o git recusar, há trabalho ali: mantenha, anote em
+  `estado.md` e avise. Arquivo ignorado (`.env`, banco local) some sem aviso: salve antes o que for único.
+- **`node_modules` que é atalho para outra pasta** (junction): remova só o atalho antes, com
+  `cmd /c rmdir <pasta>\node_modules`, sem `/s`, para não apagar as dependências do projeto original.
+- **Esperar o teste do usuário não segura worktree:** o que ele testa já está na branch principal.
+- **Antes de lançar agentes**, rode `git worktree list`. Sobrou frente já incorporada, limpe primeiro.
+- **Pacotes gerados** (zip, instalador, jar em `dist` ou `build`): ao gerar um novo, fiquem os 3 últimos,
+  mais os que o usuário publicou ou pediu para guardar.
 
 ## Revisar e tratar falha
 
