@@ -44,7 +44,7 @@ Worktree não some sozinho, e cada um leva dependências, build e outra cópia d
 está pronta depois de limpa.
 
 - **Assim que o trabalho entrar na branch principal**, confira que `git -C <pasta> status --short` está
-  vazio e que os commits estão nela; então `git worktree remove <pasta>` e `git branch -d <branch>`. Vale
+  vazio e que os commits estão nela; então `git worktree remove <pasta>` e `git branch -d <branch>`, e tire a linha de `temporarios.md`. Vale
   sem perguntar para os worktrees que esta rodada criou. Os mais antigos: mostre a lista e espere o ok.
 - **Nunca `--force`, nem apagar a pasta à mão.** Se o git recusar, há trabalho ali: mantenha, anote em
   `estado.md` e avise. Arquivo ignorado (`.env`, banco local) some sem aviso: salve antes o que for único.

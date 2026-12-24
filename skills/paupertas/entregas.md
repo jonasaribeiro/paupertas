@@ -12,6 +12,18 @@
   item vem com o link novo e diz o que mudou.
 - Não abra sozinho, a não ser que o usuário peça. Vale também para o que os agentes geraram.
 
+## Relatório da etapa em HTML (`relatorio_html: sim`)
+
+Em trabalho longo ou projeto grande, ao fechar uma etapa ou rodada de agentes, gere
+`paupertas/relatorio-<etapa>.html`: um arquivo só, sem dependência externa, simples.
+
+- O que foi feito, mostrado com capturas, antes e depois ou gráfico quando ajuda; o que foi verificado e
+  o que não foi; links para as prévias.
+- As perguntas pendentes, numeradas, cada uma com a recomendação e o que muda conforme a resposta.
+- Na conversa, só 2 ou 3 linhas de resumo, o link e as perguntas curtas, sem repetir o relatório.
+- Registre em `temporarios.md` com a condição "respondido e visto". Quando o usuário responder tudo e
+  disser que viu, apague e tire a linha.
+
 ## Trabalho visual (`previa_visual: sim`)
 
 - Antes de fazer o completo, mostre uma prévia barata com 2 ou 3 opções e a sua recomendação. Leia antes

@@ -109,9 +109,10 @@ Arquivos na mesma pasta desta skill, lidos uma vez por sessão:
 
 - vai lançar agente, um agente falhou, ou há worktree para fechar → `frentes.md`;
 - projeto grande, com várias áreas e muitas etapas, ou o projeto já tem equipe de agentes → `equipe.md`;
-- vai entregar prévia, trabalho visual, teste manual ou lista de itens do usuário → `entregas.md`;
+- vai entregar prévia, trabalho visual, teste manual, lista de itens do usuário ou relatório de etapa → `entregas.md`;
 - a mesma sequência de passos ou o mesmo tipo de trabalho está voltando → `recorrente.md`;
 - um comando falhou e você achou a solução → `erros.md`;
+- criou arquivo ou pasta temporária, terminou uma rodada, ou `paupertas/temporarios.md` tem item com mais de 7 dias → `limpeza.md`;
 - computador com Windows, antes do primeiro comando com mais de uma linha → `windows.md`;
 - trabalho que pode esgotar o limite de uso, ou `retomada` no config → `retomada.md`;
 - terminou uma rodada de agentes, ou vai mudar o modelo de um tipo de tarefa → `calibragem.md`;

@@ -114,9 +114,10 @@ Files in the same folder as this skill, read once per session:
 
 - about to launch an agent, an agent failed, or there is a worktree to close → `fronts.md`;
 - a big project, with several areas and many stages, or the project already has an agent team → `team.md`;
-- about to deliver a preview, visual work, a manual test or a list of the user's items → `deliveries.md`;
+- about to deliver a preview, visual work, a manual test, a list of the user's items or a stage report → `deliveries.md`;
 - the same sequence of steps or the same kind of work keeps coming back → `recurring.md`;
 - a command failed and you found the fix → `errors.md`;
+- created a temporary file or folder, finished a round, or `paupertas/temporarios.md` has an item older than 7 days → `cleanup.md`;
 - a Windows computer, before the first command with more than one line → `windows.md`;
 - work that may use up the usage limit, or `resume` in the config → `resume.md`;
 - a round of agents finished, or the model for a kind of task is about to change → `calibration.md`;

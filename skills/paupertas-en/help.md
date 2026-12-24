@@ -18,18 +18,21 @@ item. Do not read other files for this.
 - Gives a clickable link to every preview and generated file.
 - Turns what repeats into a script or a project skill.
 - Notes solved errors where they only load when useful.
+- Closes each stage of long work with an HTML report, with the questions, and deletes it afterwards.
+- Notes every temporary file and cleans up when it is no longer needed.
 - In a big project, proposes a team of agents with roles (director, programmer, reviewer...).
 
 **How to use it**
 - "how is it going?" or `/paupertas-en status`: progress in a few lines.
 - "note for later: ...": keeps the idea without starting the work.
+- "clean up": deletes the temporary files that can go.
 - "turn off the preview links": turns off one part.
 - "normal mode": turns the skill off for this session.
 
 **What can be turned on and off** (in the config, or by asking)
 supervisor mode · preview links · preview with options in visual work · checking before "done" ·
 checked list of items · progress · questions (before, at the end or right away) · model calibration ·
-agent team · resuming after the limit · regression tests · Windows precautions
+agent team · HTML report · temporary file cleanup · resuming after the limit · regression tests · Windows precautions
 
 Config: `paupertas/config.md` in the project or `~/.claude/paupertas/config.md` for all. Ask "create the
 paupertas config" to get the model with an explanation of each option.

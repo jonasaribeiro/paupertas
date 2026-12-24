@@ -17,18 +17,21 @@ ao item. Não leia outros arquivos para isso.
 - Dá link clicável para toda prévia e arquivo gerado.
 - Transforma o que se repete em script ou em skill do projeto.
 - Anota erros resolvidos onde só carregam quando servem.
+- Fecha cada etapa de trabalho longo com um relatório em HTML, com as perguntas, e apaga depois.
+- Anota todo arquivo temporário e faz a limpa quando ele deixa de servir.
 - Em projeto grande, propõe uma equipe de agentes com cargos (diretor, programador, revisor...).
 
 **Como usar**
 - "como está?" ou `/paupertas status`: andamento em poucas linhas.
 - "anota para depois: ...": guarda a ideia sem começar o trabalho.
+- "faz uma limpa": apaga os temporários que já podem sair.
 - "desliga os links de prévia": desliga uma parte.
 - "modo normal": desliga a skill nesta sessão.
 
 **O que dá para ligar e desligar** (no config, ou pedindo)
 modo supervisor · links de prévia · prévia com opções em trabalho visual · conferir antes de "pronto" ·
 lista de itens conferida · andamento · perguntas (antes, no fim ou na hora) · calibragem de modelo ·
-equipe de agentes · retomada depois do limite · teste de regressão · cuidados no Windows
+equipe de agentes · relatório em HTML · limpeza de temporários · retomada depois do limite · teste de regressão · cuidados no Windows
 
 Config: `paupertas/config.md` no projeto ou `~/.claude/paupertas/config.md` para todos. Peça "cria o
 config da paupertas" para ter o modelo com a explicação de cada opção.

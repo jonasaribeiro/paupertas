@@ -40,6 +40,8 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 - calibrar_modelo: perguntar      # tipo de tarefa que sempre dá certo pode ir para um modelo menor: perguntar = propõe e mostra a economia prevista | sozinho = testa e avisa | não
 - acertos_para_baixar: 5          # acertos seguidos antes de propor um modelo menor
 - equipe: propor                  # projeto grande: propor = sugere no começo uma equipe de agentes com cargos (diretor, programador, revisor...) | não
+- relatorio_html: sim             # trabalho longo: sim = cada etapa fecha com um relatório em HTML, com as perguntas, apagado depois de respondido e visto | não
+- limpeza: sim                    # sim = anota todo arquivo temporário em paupertas/temporarios.md e apaga quando liberado | perguntar = mostra a lista antes | não
 - relatorio_max_linhas: 30        # tamanho máximo do relatório que cada agente devolve
 
 ## Arquivos da Paupertas

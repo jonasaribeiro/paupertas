@@ -40,6 +40,8 @@ only the value after the colon; what comes after `#` is an explanation.
 - calibrate_model: ask            # a kind of task that always works may go to a smaller model: ask = proposes it and shows the expected saving | on its own = tries it and says so | no
 - successes_to_lower: 5           # successes in a row before proposing a smaller model
 - team: propose                   # big project: propose = suggests at the start a team of agents with roles (director, programmer, reviewer...) | no
+- html_report: yes                # long work: yes = each stage closes with an HTML report, with the questions, deleted after it is answered and seen | no
+- cleanup: yes                    # yes = notes every temporary file in paupertas/temporarios.md and deletes it when cleared | ask = shows the list first | no
 - report_max_lines: 30            # maximum size of the report each agent returns
 
 ## Paupertas files

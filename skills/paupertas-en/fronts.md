@@ -46,7 +46,7 @@ A worktree does not go away by itself, and each one carries dependencies, a buil
 files. The front is only done after it is clean.
 
 - **As soon as the work is in the main branch**, check that `git -C <folder> status --short` is empty and
-  that the commits are there; then `git worktree remove <folder>` and `git branch -d <branch>`. No need to
+  that the commits are there; then `git worktree remove <folder>` and `git branch -d <branch>`, and remove its line from `temporarios.md`. No need to
   ask for the worktrees this round created. For older ones: show the list and wait for an OK.
 - **Never `--force`, and never delete the folder by hand.** If git refuses, there is work in it: keep it,
   note it in `estado.md` and say so. An ignored file (`.env`, local database) goes without warning: save
