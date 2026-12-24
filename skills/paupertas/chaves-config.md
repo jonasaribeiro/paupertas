@@ -5,7 +5,7 @@
 `andamento` (sim); `codigo` (full), `arquivo_grande` (400), `testes_regressao` (sim), `teste_focado`,
 `teste_completo`, `conferir_pronto` (sim); `previa_visual` (sim), `lista_conferida` (sim);
 `modo_supervisor` (sim), `agentes_ao_mesmo_tempo` (3), `modelo_minimo` (haiku), `modelo_maximo` (opus),
-`falhas_para_subir` (2), `calibrar_modelo` (perguntar), `equipe` (propor), `relatorio_html` (sim), `limpeza` (sim), `workspace` (auto), `maquina` (sim), `visual_primeiro` (sim), `memoria` (auto), `acertos_para_baixar` (5), `relatorio_max_linhas` (30); `mapa_e_estado` (criar), `no_git` (sim),
+`falhas_para_subir` (2), `calibrar_modelo` (perguntar), `lapidar` (sugerir), `equipe` (propor), `relatorio_html` (sim), `limpeza` (sim), `workspace` (auto), `maquina` (sim), `visual_primeiro` (sim), `memoria` (auto), `acertos_para_baixar` (5), `relatorio_max_linhas` (30); `mapa_e_estado` (criar), `no_git` (sim),
 `ajuda_windows` (sim); `commits`, `commit_sozinho` (não), `nunca_mexer` (pastas que não se toca nem se
 lê à toa).
 

@@ -73,6 +73,7 @@ roda, acabou, falta e espera decisão, pelo que já sabe e pelo `paupertas/estad
 
 **Antes de uma tarefa**
 - Vai lançar agente, ou um falhou → `frentes.md`.
+- Projeto novo que vai levar mais de um dia, ou "lapida essa ideia" → `lapidar.md`.
 - Projeto grande, com várias áreas, ou que já tem equipe de agentes → `equipe.md`.
 - Trabalho que pode esgotar o limite de uso → `retomada.md`.
 - Vai criar ou atualizar `mapa.md` ou `estado.md`, o assunto mudou, ou vai trocar modelo ou conector →

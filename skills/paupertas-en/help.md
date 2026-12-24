@@ -23,11 +23,13 @@ item. Do not read other files for this.
 - Closes each stage of long work with an HTML report, with the questions, and deletes it afterwards.
 - Notes every temporary file and cleans up when it is no longer needed.
 - In a folder with several projects, keeps an index and reads only the task's project.
+- In a new project, offers to refine the idea: rounds of questions and a critic that looks for where each choice could go wrong.
 - In a big project, proposes a team of agents with roles (director, programmer, reviewer...).
 
 **How to use it**
 - "how is it going?" or `/paupertas-en status`: progress in a few lines.
 - "note for later: ...": keeps the idea without starting the work.
+- "refine this idea" or `/paupertas refine`: starts the refining.
 - "clean up": deletes the temporary files that can go.
 - "turn off the preview links": turns off one part.
 - "normal mode": turns the skill off for this session.
@@ -35,7 +37,7 @@ item. Do not read other files for this.
 **What can be turned on and off** (in the config, or by asking)
 supervisor mode · show instead of describing · preview links · preview with options in visual work · checking before "done" ·
 checked list of items · progress · questions (before, at the end or right away) · model calibration ·
-agent team · HTML report · temporary file cleanup · workspace with several projects · machine record · big project memory · resuming after the limit · regression tests · Windows precautions
+refine the idea in a new project · agent team · HTML report · temporary file cleanup · workspace with several projects · machine record · big project memory · resuming after the limit · regression tests · Windows precautions
 
 Config: `paupertas/config.md` in the project or `~/.claude/paupertas/config.md` for all. Ask "create the
 paupertas config" to get the model with an explanation of each option.

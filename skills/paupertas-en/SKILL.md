@@ -77,6 +77,7 @@ without exploring.
 
 **Before a task**
 - About to launch an agent, or one failed → `fronts.md`.
+- A new project that will take more than a day, or "refine this idea" → `refine.md`.
 - A big project, with several areas, or one that already has an agent team → `team.md`.
 - Work that may use up the usage limit → `resume.md`.
 - About to create or update `mapa.md` or `estado.md`, the subject changed, or about to switch model or
