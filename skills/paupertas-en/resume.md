@@ -26,5 +26,8 @@ With `resume: always with agents` in the config, do not ask: when launching agen
 `reset_5h` (and the weekly one, if `weekly_resume: yes`) and say so in one line. With `resume: never`, do
 not ask and do not schedule.
 
+**A scheduled check** of any kind: the longest interval that serves, since each run rereads the
+conversation; delete it when the work is done.
+
 **Pausing on request** ("save it so we can continue later"): stop the agents in order, write in
 `estado.md` what each one did and the next step, and say in one line how to come back.

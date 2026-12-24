@@ -6,7 +6,9 @@ what does, with the reason. Store it by reach, so it only enters the context whe
 - applies to certain files → the project's `.claude/rules/<topic>.md`, with `paths:` in the
   frontmatter (a list of globs); Claude Code only loads it when working on those files;
 - applies to the whole project → `paupertas/mapa.md`;
-- it is about the computer (a missing program, the terminal, a path) → `~/.claude/paupertas/maquina.md`;
+- it is about the computer (a missing program, the terminal, a path) → `~/.claude/paupertas/maquina.md`,
+  with the date (`machine`); correct there a fact that turns out wrong; up to ~40 lines, and give agents
+  only the lines that help;
 - it is a user preference for any project → the global CLAUDE.md, with their OK (the automatic memory is
   separate per project).
 

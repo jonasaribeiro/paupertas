@@ -1,0 +1,25 @@
+# Context: the paupertas folder and what always loads
+
+## Folder `paupertas/` at the root of the project
+
+Created when useful (`map_and_state`). Short files, written for Claude:
+
+- **`mapa.md`** (map) — only what reading the code does not quickly show: what already exists to reuse,
+  commands that are not obvious, scripts and when to use them, pitfalls. No description of folders.
+  Target: up to ~100 lines; if it grows, summarize.
+- **`estado.md`** (state) — goal, done, running, next step, pending decisions and the standing rules the
+  user gave. Update it at every step of long work; when resuming, read it first. At the end, leave 2 or 3
+  lines.
+
+If the project already has something equivalent, point to it instead of duplicating. Several projects in
+the same folder: `workspace.md`.
+
+## New subject
+
+Suggest `/clear`, with the progress saved in `estado.md` and `/rename` first so they can come back. It is
+better than `/compact`, which only fits a natural break. To abandon a wrong path, `/rewind`.
+
+## What only serves one kind of task
+
+If CLAUDE.md, the map or the memory hold a passage used only for one kind of task or for certain files,
+propose moving it to a skill or a rule with `paths`, which only load when useful. Move it only with an OK.

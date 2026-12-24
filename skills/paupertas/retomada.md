@@ -24,5 +24,8 @@ próximo. Ao terminar, apague todos (CronDelete) e avise numa linha. Não pergun
 Com `retomada: sempre com agentes` no config, não pergunte: ao lançar agentes, agende com `reset_5h` (e o
 semanal, se `retomada_semanal: sim`) e avise numa linha. Com `retomada: nunca`, não pergunte nem agende.
 
+**Checagem agendada** de qualquer tipo: o intervalo mais longo que serve, porque cada disparo relê a
+conversa; apague quando o trabalho acabar.
+
 **Pausar a pedido** ("salva para continuar depois"): pare os agentes em ordem, grave em `estado.md` o que
 cada um fez e o próximo passo, e diga numa linha como voltar.
