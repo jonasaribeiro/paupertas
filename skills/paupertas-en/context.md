@@ -12,7 +12,7 @@ Created when useful (`map_and_state`). Short files, written for Claude:
   lines.
 
 If the project already has something equivalent, point to it instead of duplicating. Several projects in
-the same folder: `workspace.md`.
+the same folder: `workspace.md`. A big project, with many sessions: layered memory in `project-memory.md`.
 
 ## New subject
 

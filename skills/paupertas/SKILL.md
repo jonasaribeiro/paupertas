@@ -82,7 +82,8 @@ acabou, o que falta e o que espera decisão, pelo que já sabe e por `paupertas/
 - Vai lançar agente → `frentes.md`.
 - Projeto grande, com várias áreas e muitas etapas, ou que já tem equipe de agentes → `equipe.md`.
 - Trabalho que pode esgotar o limite de uso → `retomada.md`.
-- Vai criar ou atualizar o `mapa.md` ou o `estado.md`, ou o assunto mudou → `contexto.md`.
+- Vai criar ou atualizar o `mapa.md` ou o `estado.md`, ou o assunto mudou → `contexto.md`. Antes de
+  pesquisar ou decidir de novo, veja `paupertas/decisoes.md` e `pesquisas.md`, se existirem.
 - Computador com Windows, antes do primeiro comando com mais de uma linha → `windows.md`.
 
 **Durante**
@@ -95,6 +96,8 @@ acabou, o que falta e o que espera decisão, pelo que já sabe e por `paupertas/
 
 **Fim de uma rodada ou etapa**
 - Relatório da etapa → `entregas.md`.
+- Projeto grande: anotar o que a próxima sessão teria de redescobrir; também antes de `/clear` ou de
+  pausa longa → `memoria.md`.
 - Acertos e falhas dos agentes → `calibragem.md`.
 - Worktree, pacote ou temporário para fechar, ou `temporarios.md` com item de mais de 7 dias → `limpeza.md`.
 - O usuário quer criar ou mudar o config → `chaves-config.md`.

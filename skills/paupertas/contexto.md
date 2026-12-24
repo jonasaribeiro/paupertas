@@ -12,7 +12,7 @@ Criada quando for útil (`mapa_e_estado`). Arquivos curtos, escritos para o Clau
   linhas.
 
 Se o projeto já tem algo equivalente, aponte para ele em vez de duplicar. Vários projetos na mesma pasta:
-`workspace.md`.
+`workspace.md`. Projeto grande, com muitas sessões: memória em camadas em `memoria.md`.
 
 ## Assunto novo
 

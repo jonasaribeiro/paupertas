@@ -49,6 +49,7 @@ depois dos dois-pontos; o que vem depois de `#` é explicação.
 
 ## Arquivos da Paupertas
 - mapa_e_estado: criar            # criar = cria paupertas/mapa.md (o que já existe para reaproveitar, comandos e armadilhas) e paupertas/estado.md (onde parou) | não criar
+- memoria: auto                   # projeto grande: auto = anota decisões, pesquisas e armadilhas em camadas que só carregam quando servem | não
 - no_git: sim                     # sim = a pasta paupertas/ vai para o git | não = entra no .gitignore
 - ajuda_windows: sim              # sim = usa a lista de cuidados com comandos no Windows | não
 

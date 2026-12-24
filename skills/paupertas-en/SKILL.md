@@ -86,7 +86,8 @@ finished, what is left and what awaits a decision, from what you already know an
 - About to launch an agent → `fronts.md`.
 - A big project, with several areas and many stages, or one that already has an agent team → `team.md`.
 - Work that may use up the usage limit → `resume.md`.
-- About to create or update `mapa.md` or `estado.md`, or the subject changed → `context.md`.
+- About to create or update `mapa.md` or `estado.md`, or the subject changed → `context.md`. Before
+  researching or deciding again, check `paupertas/decisoes.md` and `pesquisas.md`, if they exist.
 - A Windows computer, before the first command with more than one line → `windows.md`.
 
 **During**
@@ -99,6 +100,8 @@ finished, what is left and what awaits a decision, from what you already know an
 
 **End of a round or stage**
 - Stage report → `deliveries.md`.
+- A big project: note what the next session would have to rediscover; also before `/clear` or a long
+  pause → `project-memory.md`.
 - Agents' successes and failures → `calibration.md`.
 - A worktree, package or temporary file to close, or `temporarios.md` with an item older than 7 days →
   `cleanup.md`.

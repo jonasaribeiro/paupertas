@@ -18,6 +18,7 @@ item. Do not read other files for this.
 - Shows instead of describing: before and after, diagrams, charts instead of tables, also in the product.
 - Gives a clickable link to every preview and generated file.
 - Turns what repeats into a script or a project skill.
+- In a big project, keeps decisions, research and pitfalls so the next session does not rediscover them.
 - Notes solved errors where they only load when useful, and what works or not on this computer.
 - Closes each stage of long work with an HTML report, with the questions, and deletes it afterwards.
 - Notes every temporary file and cleans up when it is no longer needed.
@@ -34,7 +35,7 @@ item. Do not read other files for this.
 **What can be turned on and off** (in the config, or by asking)
 supervisor mode · show instead of describing · preview links · preview with options in visual work · checking before "done" ·
 checked list of items · progress · questions (before, at the end or right away) · model calibration ·
-agent team · HTML report · temporary file cleanup · workspace with several projects · machine record · resuming after the limit · regression tests · Windows precautions
+agent team · HTML report · temporary file cleanup · workspace with several projects · machine record · big project memory · resuming after the limit · regression tests · Windows precautions
 
 Config: `paupertas/config.md` in the project or `~/.claude/paupertas/config.md` for all. Ask "create the
 paupertas config" to get the model with an explanation of each option.

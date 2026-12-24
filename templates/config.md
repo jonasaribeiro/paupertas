@@ -49,6 +49,7 @@ only the value after the colon; what comes after `#` is an explanation.
 
 ## Paupertas files
 - map_and_state: create           # create = creates paupertas/mapa.md (what already exists to reuse, commands and pitfalls) and paupertas/estado.md (where it stopped) | don't create
+- memory: auto                    # big project: auto = notes decisions, research and pitfalls in layers that only load when useful | no
 - in_git: yes                     # yes = the paupertas/ folder goes to git | no = goes into .gitignore
 - windows_help: yes               # yes = uses the list of precautions for commands on Windows | no
 
